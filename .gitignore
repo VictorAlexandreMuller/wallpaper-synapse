@@ -1,0 +1,39 @@
+# Dependências de desenvolvimento
+node_modules/
+
+# Arquivos intermediários de compilação .NET
+**/obj/
+
+# Cache
+.cache/
+.vite/
+*.tsbuildinfo
+
+# Resultados de testes
+coverage/
+test-results/
+playwright-report/
+
+# Configurações locais
+.claude/settings.local.json
+.vscode/
+.idea/
+.vs/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+
+# Credenciais e certificados privados
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
