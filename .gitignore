@@ -3,6 +3,10 @@ node_modules/
 
 # Arquivos intermediários de compilação .NET
 **/obj/
+**/bin/
+
+# Instalador gerado (publicado como anexo das Releases do GitHub)
+exe/installer/
 
 # Cache
 .cache/

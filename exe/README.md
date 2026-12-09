@@ -17,9 +17,36 @@ WebGL 2 renderizado pela GPU a cada quadro, com todos os presets, modos visuais,
 
 ## Instalação
 
-1. Copie `SynapseWallpaper.exe` para uma pasta permanente, por exemplo `%LOCALAPPDATA%\Programs\SYNAPSE\`.
-2. Dê dois cliques. O wallpaper aparece atrás dos ícones e o ícone do SYNAPSE fica na bandeja
-   (perto do relógio — pode estar em “Mostrar ícones ocultos”).
+Execute **`SYNAPSE_Setup.exe`** (gerado em `installer/windows/`; publicado nas *Releases* do GitHub) e
+siga o assistente:
+
+| Etapa / opção | Padrão | O que faz |
+| --- | --- | --- |
+| Pasta | `%LOCALAPPDATA%\Programs\SYNAPSE` | Instalação **só para o seu usuário**: não pede administrador (UAC) |
+| Iniciar automaticamente com o Windows | **ligada** | Grava `HKCU\…\Run` › `SYNAPSE Wallpaper`; muda depois em Configurações › Sistema ou no menu da bandeja |
+| Criar atalho na área de trabalho | desligada | `SYNAPSE.lnk` na área de trabalho (o atalho do menu Iniciar é sempre criado) |
+| Executar o SYNAPSE ao concluir | **ligada** | Abre o wallpaper assim que o assistente termina |
+
+- O **WebView2 Runtime** já vem no Windows 11 e no Windows 10 atualizado; se faltar, o instalador roda o
+  instalador oficial da Microsoft que vai embutido nele (o próprio runtime precisa de internet para baixar).
+- O SYNAPSE aparece em **Configurações › Aplicativos › Aplicativos instalados** (com ícone, versão e
+  desinstalador).
+- **Atualizar**: rode o `SYNAPSE_Setup.exe` da versão nova por cima. O SYNAPSE aberto é fechado pelo
+  próprio instalador, os arquivos são trocados e **as suas configurações ficam como estavam**. As opções
+  do assistente já vêm marcadas conforme o estado atual (por exemplo, se você desligou a inicialização
+  automática pelo app, ela continua desligada).
+- Instância única: abrir o SYNAPSE de novo enquanto ele roda só abre as Configurações.
+- Instalação silenciosa (TI/scripts): `SYNAPSE_Setup.exe /VERYSILENT /SUPPRESSMSGBOXES` (opções padrão)
+  ou com `/TASKS="autostart,desktopicon"`; `/ALLUSERS` instala para todos os usuários em
+  `C:\Program Files\SYNAPSE` (pede administrador). Numa atualização silenciosa sem `/TASKS` as opções
+  atuais do usuário são mantidas.
+- Uso portátil (sem instalador) continua possível: copie `publish/SynapseWallpaper.exe` para uma pasta
+  permanente e dê dois cliques.
+
+O wallpaper aparece atrás dos ícones e o ícone do SYNAPSE fica na bandeja (perto do relógio — pode estar
+em “Mostrar ícones ocultos”). O Windows pode mostrar o aviso do SmartScreen (“Editor desconhecido”) ao
+abrir o instalador baixado da internet, porque ele não tem assinatura digital: *Mais informações ›
+Executar assim mesmo*.
 
 Na **primeira** execução o app prepara o WebView2 e o cache de shaders da GPU (cerca de 8 s); nas
 seguintes o wallpaper aparece em 1–4 s.
@@ -85,7 +112,8 @@ Tudo isso é ajustável em **Configurações › Desempenho**.
 
 ## Inicialização automática com o Windows
 
-**Ativar:** menu da bandeja › *Iniciar automaticamente com o Windows*, ou Configurações › Sistema.
+O instalador já deixa ligada (opção padrão do assistente). **Ativar / desativar depois:** menu da
+bandeja › *Iniciar automaticamente com o Windows*, ou Configurações › Sistema.
 
 O app grava, só para o seu usuário, o valor `SYNAPSE Wallpaper` em
 `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run` com o comando
@@ -144,8 +172,14 @@ aberto).
 
 ## Desinstalar
 
-1. Desative *Iniciar automaticamente com o Windows* (remove o valor do registro) e clique em *Sair*.
-2. Apague o `SynapseWallpaper.exe` e, se quiser, as pastas `%APPDATA%\SYNAPSE` e `%LOCALAPPDATA%\SYNAPSE`.
+**Configurações do Windows › Aplicativos › Aplicativos instalados › SYNAPSE › Desinstalar** (ou
+*Desinstalar SYNAPSE* no menu Iniciar). O desinstalador fecha o SYNAPSE se estiver aberto e remove o
+programa, os atalhos, a inicialização automática, os logs e o cache do WebView2
+(`%LOCALAPPDATA%\SYNAPSE`). No fim ele pergunta se também deve apagar as suas configurações
+(`%APPDATA%\SYNAPSE`) — o padrão é **mantê-las**, para uma reinstalação futura.
+
+Uso portátil: desative *Iniciar automaticamente com o Windows*, clique em *Sair* e apague o `.exe` e,
+se quiser, as pastas `%APPDATA%\SYNAPSE` e `%LOCALAPPDATA%\SYNAPSE`.
 
 ## Problemas comuns
 

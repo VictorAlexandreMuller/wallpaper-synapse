@@ -1,6 +1,6 @@
 # Limitações e itens não verificados — SYNAPSE para Windows
 
-Estado em 2026-12-08, máquina de desenvolvimento: Windows 11 Pro build 26300 (camada 24H2+), RTX 2070
+Estado em 2026-12-08 (instalador: 2026-12-09, ver TEST_REPORT §10), máquina de desenvolvimento: Windows 11 Pro build 26300 (camada 24H2+), RTX 2070
 SUPER, monitor 1 1920×1080 @ 179 Hz (100 %), monitor 2 1280×1024 (100 %), WebView2 Runtime
 158.0.4370.61. Resultados medidos em [`TEST_REPORT.md`](TEST_REPORT.md).
 
@@ -14,13 +14,20 @@ SUPER, monitor 1 1920×1080 @ 179 Hz (100 %), monitor 2 1280×1024 (100 %), WebV
 | **Tela desligada** (energia) | — | Notificação `GUID_CONSOLE_DISPLAY_STATE` registrada e observada (“display on” no log ao iniciar); “display off” não observado. |
 | **Bateria / Economia de energia reais** | Desktop sem bateria | Política testada com estado de energia simulado: WORLD CHAMPIONSHIP manteve 3840×2160 internos e só limitou a 30 FPS; ULTRA entrou em economia. A leitura de `GetSystemPowerStatus` roda, mas sem bateria real. |
 | **Conectar/desconectar monitor, mudar resolução/escala** | Exigiria mexer na configuração de vídeo do usuário | `WM_DISPLAYCHANGE` → reavaliação (1,2 s) e reconstrução/ajuste implementados. |
-| **DPI ≠ 100 %** | Ambos os monitores estão em 100 % | Coordenadas em pixels físicos (Per-Monitor V2), `RasterizationScale` = DPI/96 por monitor. Não verificado em 125/150/200 %. |
+| **DPI ≠ 100 %** | — | **125 % verificado em 2026-12-09** (notebook 1920×1080: saída 1920×1080, página 1536×864 CSS @ dpr 1,25). 150/200 % não verificados. |
 | **Monitor 4K físico** | Não disponível | 4K testado por supersampling (`--force4k`): saída e interna 3840×2160 / 3840×3072 a 60 FPS. |
 | **Windows 10 e Windows 11 antes do 24H2** | Só há esta máquina | Os métodos de anexação legados (WorkerW irmão via `0x052C`; filho do `Progman`) estão implementados, mas só a variante 24H2+ foi exercitada. |
 | **Login real com inicialização automática** | Exigiria encerrar a sessão | Testados: gravação/remoção do valor `Run` (restaurado ao estado anterior) e o modo `--autostart` iniciado manualmente (silencioso, sem janela, espera do shell, 2ª instância ignorada). |
 | **Confirmação visual na tela** | Não capturo a tela do usuário | Verificado estruturalmente (árvore e z-order: dentro do WorkerW, abaixo do `SHELLDLL_DefView`) e pelo conteúdo renderizado pelo próprio WebView2 (PNGs). **Peça ao usuário para olhar a área de trabalho.** |
 | **Reatividade ao áudio com som tocando** | — | Captura WASAPI implementada; não houve teste com áudio ligado (padrão desligado). |
 | **Cliques na área vazia** (interatividade) | Exigiria clicar na área de trabalho do usuário | Hook passivo implementado; ligado/desligado conforme estado, visto no log. |
+
+| **Instalador: WebView2 Runtime ausente** | O runtime está instalado nesta máquina (e não deve ser removido) | O instalador detecta o runtime (HKLM 32/64 e HKCU) e, se faltar, roda o bootstrapper oficial embutido (assinatura Microsoft verificada no build) — caminho não exercitado; o bootstrapper precisa de internet. |
+| **Instalador: `/ALLUSERS` (Program Files, com UAC)** | Exigiria administrador | Só a instalação por usuário (padrão) foi validada. |
+| **Instalador no Windows 10** | Só há Windows 11 disponível | `MinVersion=10.0.17763`; mesmo código. |
+| **SmartScreen ao baixar o instalador da internet** | O teste usou o arquivo local | Sem assinatura digital, o Windows deve mostrar “Editor desconhecido” (*Mais informações › Executar assim mesmo*). |
+| **Desempenho na tomada nesta máquina (Intel UHD)** | O notebook estava na bateria a 15 % | As 5 verificações de desempenho do autoteste falharam limitadas pela bateria (ver TEST_REPORT §10); repetir na tomada. |
+| **Linux e macOS** | Fora do escopo por decisão do usuário (2026-12-09) | Nenhum pacote, host ou build para esses sistemas. |
 
 ## Limitações conhecidas
 
@@ -43,6 +50,7 @@ SUPER, monitor 1 1920×1080 @ 179 Hz (100 %), monitor 2 1280×1024 (100 %), WebV
 - **FPS acima da taxa do monitor** não é possível (o `requestAnimationFrame` segue o vsync); em um
   monitor de 60 Hz, 120/144 FPS equivalem a 60.
 - **Tamanho do executável**: ~48 MB (runtime .NET + WinForms embutidos; WinForms não admite trimming).
-- **Sem assinatura digital** (Authenticode): o SmartScreen pode avisar na primeira execução de um
-  arquivo baixado. Não há certificado neste projeto.
+- **Sem assinatura digital** (Authenticode) no `SynapseWallpaper.exe` e no `SYNAPSE_Setup.exe`: o SmartScreen
+  pode avisar na primeira execução de um arquivo baixado. Não há certificado neste projeto; com um
+  certificado, basta assinar os dois arquivos (`signtool`) antes de publicar.
 - **Áudio**: só o dispositivo de saída padrão; troca de dispositivo é detectada e reconecta em ~2 s.

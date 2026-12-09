@@ -19,9 +19,14 @@ User-facing docs are in Portuguese under `docs/`; code and comments are in Engli
 
 A native host (C# / .NET 10 / WinForms + WebView2) runs the same `dist/` behind the desktop icons without
 Wallpaper Engine. Details and gotchas: **`exe/CLAUDE.md`**; user docs `exe/README.md`, `exe/BUILD.md`.
+**Scope: Windows 10/11 only** — Linux and macOS distributions were dropped by the user; don't add them back.
 
 - All exe work stays in `exe/`; the binary is `exe/publish/SynapseWallpaper.exe`
-  (`powershell -ExecutionPolicy Bypass -File exe\scripts\build.ps1` = `npm run build` + `dotnet publish`).
+  (`powershell -ExecutionPolicy Bypass -File exe\scripts\build.ps1` = `npm run build` + `dotnet publish`, in the
+  .NET SDK container when no local SDK). Version: `exe/VERSION`.
+- Installer: `exe\packaging\windows\build-installer.ps1` (Inno Setup) → `exe/installer/windows/SYNAPSE_Setup.exe`
+  (per user, no UAC; autostart on by default, desktop shortcut off by default; git-ignored, published as a
+  GitHub Release asset).
 - The exe embeds `dist/` unmodified. Never change the web build for the exe's sake: host behaviour lives in
   `exe/src/SynapseWallpaper/Web/host-bridge.js` (emulated WE API) and the C# code.
 - Web changes reach the exe only after a rebuild; the settings UI is generated from `properties.json`, so new

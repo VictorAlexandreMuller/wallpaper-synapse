@@ -25,6 +25,20 @@ causal.
 | Testes | 12 grupos / 122 verificações automatizadas em GPU real ([relatório](docs/TEST_REPORT.md)) |
 | Pacote final | `dist/` com 5 arquivos, ≈ 765 KB, 100 % offline |
 
+## Aplicativo para Windows (sem Wallpaper Engine)
+
+O mesmo wallpaper roda sozinho no **Windows 10 e 11 (64 bits)**, atrás dos ícones da área de trabalho,
+com todos os presets, modos visuais, efeitos e eventos, 100 % offline:
+
+1. Baixe **`SYNAPSE_Setup.exe`** nas *Releases* do GitHub (ou gere com
+   `exe\packaging\windows\build-installer.ps1`, ver [exe/BUILD.md](exe/BUILD.md)).
+2. Execute e siga o assistente: instala só para o seu usuário (sem pedir administrador), com
+   *Iniciar automaticamente com o Windows* ligado e *Atalho na área de trabalho* desligado por padrão.
+3. Ajuste tudo em **Configurações** (ícone na bandeja). Desinstale por *Aplicativos instalados*.
+
+Detalhes, linha de comando e solução de problemas: [exe/README.md](exe/README.md). Linux e macOS não
+são suportados.
+
 ## Uso rápido
 
 ```powershell
@@ -56,6 +70,7 @@ Parâmetros de URL para desenvolvimento: `quality`, `mode`, `camera`, `seed`, `s
 | [docs/EVALUATION.md](docs/EVALUATION.md) | matriz de avaliação interna com evidências |
 | [docs/LIMITATIONS.md](docs/LIMITATIONS.md) | o que não foi verificado e por quê |
 | [docs/CHECKPOINTS.md](docs/CHECKPOINTS.md) | estado do projeto e decisões (retomada segura) |
+| [exe/README.md](exe/README.md) · [exe/BUILD.md](exe/BUILD.md) | aplicativo e instalador para Windows: uso, build, distribuição |
 | [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) | licenças e atribuições |
 
 ## Estrutura

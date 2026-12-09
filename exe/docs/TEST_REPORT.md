@@ -117,3 +117,39 @@ script de medição só somou os processos do Chrome, sem separar os renderizado
 Após o build completo (`exe/scripts/build.ps1`, que roda `npm run build`), os 5 arquivos de `dist/`
 continuam **idênticos (SHA-256)** à cópia instalada em `wallpaper_engine/projects/myprojects/synapse`.
 Nenhum arquivo do projeto web foi alterado para o aplicativo.
+
+## 10. Instalador `SYNAPSE_Setup.exe` 1.1.0 (2026-12-09)
+
+Máquina: Windows 11 Pro build 26200, Intel UHD Graphics (iGPU), 1 monitor 1920×1080 a **125 %**,
+**na bateria (15 %, descarregando)**, WebView2 Runtime 158.0.4370.61, Wallpaper Engine aberto. Estado antes
+dos testes: nada instalado, sem configurações — e o mesmo estado foi restaurado no fim. Relatórios:
+`exe/test-results/installer-1.1.0/` (`selftest-report.json`, `installer-lifecycle-report.json`).
+
+**Assistente interativo** (percorrido pelo usuário com as opções padrão): instalado em
+`%LOCALAPPDATA%\Programs\SYNAPSE` sem UAC, WebView2 detectado (não reinstalado), início automático
+gravado, sem atalho na área de trabalho, SYNAPSE aberto ao concluir — wallpaper pronto em 2 s, WebGL 2
+na GPU Intel (ANGLE/D3D11), atrás dos ícones (`ProgmanWorkerW`).
+
+**Ciclo de vida (instalação silenciosa, 25/25):** instalação nova com padrões (Run ligado, sem atalho,
+menu Iniciar, entrada em *Aplicativos instalados* com versão 1.1.0) · app inicia e fica pronto ·
+atualização **com o SYNAPSE aberto** (fechado pelo IPC do próprio app antes da cópia) · configurações
+preservadas (FPS 30, velocidade do fluxo 137, pausa em janela maximizada desligada) · início automático e
+ausência de atalho mantidos · app atualizado inicia · segunda execução não cria outra instância (repassa
+“abrir Configurações”, código 2) · `/TASKS="autostart,desktopicon"` cria `SYNAPSE.lnk` apontando para o
+exe · `/TASKS=""` remove atalho e valor Run · `/MERGETASKS="autostart"` grava de novo · desinstalação
+**com o app aberto**: fecha o app, remove pasta, entrada de *Aplicativos*, valor Run, atalho do menu
+Iniciar, logs e cache do WebView2, e mantém `%APPDATA%\SYNAPSE` (resposta padrão “Não”).
+
+Problema encontrado e corrigido: numa atualização, a sincronização das opções com o estado atual
+(`CurPageChanged`) também roda no modo silencioso e anulava `/TASKS` explícito → agora só sincroniza
+quando não há `/TASKS`/`/MERGETASKS`.
+
+**Autoteste do exe instalado** (`--selftest … --seconds 20 --check-all`): 27/32. Passaram anexação
+atrás dos ícones, WebGL 2 na GPU de hardware, saída 1920×1080 a 125 %, animação, captura, sem erros de
+console, pausa/retomada, pausa profunda, política de energia, offline, gravação das configurações,
+recuperação após destruir a janela, partida pausada, tela cheia, todas as seções das Configurações (com a
+barra de rolagem corrigida), limite de FPS vindo da página, início automático (gravado, removido e
+restaurado). **Falharam só as 5 verificações de desempenho** (FPS 18–22 em vez de 60; travamento de 430 ms
+ao abrir as Configurações; restauração do preset após economia medida com FPS abaixo do alvo): a iGPU
+estava na bateria a 15 % e é limitada pelo Windows. Na mesma bateria de testes em 2026-12-08 (desktop,
+RTX 2070 SUPER, na tomada) essas verificações passaram (36/36). **Repetir com o notebook na tomada.**

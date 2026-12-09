@@ -7,9 +7,13 @@ para Wallpaper Engine) e (2) o app .NET que o embute e o executa no WebView2.
 
 | Ferramenta | Versão usada | Para quê |
 | --- | --- | --- |
-| .NET SDK | 10.0.404 (`winget install Microsoft.DotNet.SDK.10`) | compilar e publicar o app |
+| .NET SDK | 10.0.4xx (`winget install Microsoft.DotNet.SDK.10`) **ou** Docker Desktop | compilar e publicar o app (sem SDK, `build.ps1` usa o contêiner oficial `mcr.microsoft.com/dotnet/sdk:10.0` — resultado equivalente) |
 | Node.js + npm | Node 24 (≥ 20) | build web (`npm run build` na raiz) |
+| Inno Setup | 6.4 ou mais novo (usado: 6.7.4, `winget install JRSoftware.InnoSetup`) | gerar o instalador `SYNAPSE_Setup.exe` |
 | Windows 10/11 x64 | — | WinForms/WebView2 |
+
+A versão do app e do instalador vem de um único arquivo: **`exe/VERSION`** (lido pelo `.csproj` e pelo
+script do Inno Setup).
 
 Quem só **usa** o `.exe` não precisa de nada disso (ver `README.md`).
 
@@ -25,14 +29,42 @@ O script:
 
 1. roda `npm ci` (se faltar `node_modules`) e `npm run build` → `dist/` (tsc → Vite → empacotamento e
    validação do projeto Wallpaper Engine; o build é determinístico);
-2. limpa `exe/publish/` e roda `dotnet publish -c Release` (x64, autocontido, arquivo único,
-   comprimido, símbolos embutidos);
+2. roda `dotnet publish -c Release` (x64, autocontido, arquivo único, comprimido, símbolos embutidos)
+   numa pasta temporária e só então substitui `exe/publish/` (um build com erro não apaga o `.exe`
+   anterior); sem .NET SDK local (ou com `-Docker`) o publish roda no contêiner oficial do SDK;
 3. lista o resultado com SHA-256.
 
 Resultado: **`exe/publish/SynapseWallpaper.exe`** (~48 MB, arquivo único; inclui o runtime .NET 10, o
 WinForms, o `WebView2Loader.dll` nativo e todo o conteúdo web).
 
 `-SkipWeb` reaproveita o `dist/` existente (só recompila o app).
+
+## Instalador (`SYNAPSE_Setup.exe`)
+
+```powershell
+powershell -ExecutionPolicy Bypass -File exe\packaging\windows\build-installer.ps1            # app + instalador
+powershell -ExecutionPolicy Bypass -File exe\packaging\windows\build-installer.ps1 -SkipApp   # reaproveita exe\publish
+```
+
+O script confere que a versão do `.exe` é a de `exe/VERSION`, gera a arte do assistente se faltar
+(`make-wizard-art.ps1`), baixa e valida (assinatura Microsoft) o instalador do WebView2 Runtime para
+`exe/packaging/.cache/`, encontra o `ISCC.exe` (`-Iscc`, `%ISCC%`, Program Files ou
+`%LOCALAPPDATA%\Programs\Inno Setup 6`) e compila `exe/packaging/windows/synapse.iss`.
+
+Resultado: **`exe/installer/windows/SYNAPSE_Setup.exe`** (~47 MB) + `SYNAPSE_Setup.exe.sha256`.
+
+Conteúdo do instalador: só `SynapseWallpaper.exe` (que já embute o `dist/`, as Configurações e o runtime
+.NET), `THIRD_PARTY_LICENSES.md` e o bootstrapper do WebView2 (extraído só se o runtime faltar). Nada de
+código-fonte, testes, capturas, referências, documentação interna, configurações do Claude Code ou
+ferramentas de build.
+
+### Publicar no GitHub Releases
+
+```powershell
+gh release create v1.1.0 exe\installer\windows\SYNAPSE_Setup.exe exe\installer\windows\SYNAPSE_Setup.exe.sha256 --title "SYNAPSE 1.1.0" --notes-file <notas.md>
+```
+
+`exe/installer/` fica fora do Git (`.gitignore`): o instalador é publicado como anexo da *release*.
 
 ## Passo a passo manual
 
@@ -91,9 +123,12 @@ O autoteste é recusado (código 4) se o SYNAPSE já estiver aberto: feche-o ant
 
 ```
 exe/
-  README.md  BUILD.md  CLAUDE.md
+  README.md  BUILD.md  CLAUDE.md  VERSION
   publish/SynapseWallpaper.exe          ← executável final
+  installer/windows/SYNAPSE_Setup.exe   ← instalador (gerado; fora do Git)
   scripts/build.ps1                     ← build completo
+  packaging/windows/                    ← synapse.iss (Inno Setup), build-installer.ps1, arte do assistente
+  packaging/.cache/                     ← downloads e área temporária do build (fora do Git)
   scripts/make-icon.mjs                 ← regenera assets/synapse.ico e PNGs (Chrome local)
   assets/                               ← ícone + miniaturas das Configurações
   docs/DECISIONS.md  LIMITATIONS.md  TEST_REPORT.md

@@ -23,7 +23,8 @@
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
 
-    <Version>1.0.0</Version>
+    <!-- Single version for the app and every installer (Inno Setup, .deb, .rpm): exe/VERSION -->
+    <Version>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\..\VERSION').Trim())</Version>
     <Product>SYNAPSE — The Architecture of Intelligence</Product>
     <AssemblyTitle>SYNAPSE Wallpaper</AssemblyTitle>
     <Description>SYNAPSE live 3D wallpaper for Windows (standalone, no Wallpaper Engine required)</Description>
