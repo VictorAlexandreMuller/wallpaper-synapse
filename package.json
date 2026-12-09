@@ -8,10 +8,7 @@
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build && node scripts/package-wallpaper.mjs",
-    "preview": "vite preview --port 4174",
-    "capture": "node scripts/capture.mjs",
-    "bench": "node scripts/bench.mjs",
-    "test": "node tests/run-tests.mjs"
+    "preview": "vite preview --port 4174"
   },
   "dependencies": {
     "three": "^0.187.0"

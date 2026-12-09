@@ -30,7 +30,7 @@ causal.
 O mesmo wallpaper roda sozinho no **Windows 10 e 11 (64 bits)**, atrás dos ícones da área de trabalho,
 com todos os presets, modos visuais, efeitos e eventos, 100 % offline:
 
-1. Baixe **`SYNAPSE_Setup.exe`** nas *Releases* do GitHub (ou gere com
+1. Baixe **[`SYNAPSE_Setup.exe`](SYNAPSE_Setup.exe)** (raiz do repositório ou *Releases* do GitHub; ou gere com
    `exe\packaging\windows\build-installer.ps1`, ver [exe/BUILD.md](exe/BUILD.md)).
 2. Execute e siga o assistente: instala só para o seu usuário (sem pedir administrador), com
    *Iniciar automaticamente com o Windows* ligado e *Atalho na área de trabalho* desligado por padrão.
@@ -45,9 +45,6 @@ são suportados.
 npm install
 npm run dev          # http://localhost:5173/?debug=1
 npm run build        # typecheck + bundle + dist/ pronto para o Wallpaper Engine
-npm test             # suíte automatizada (GPU real, via Chrome local)
-npm run bench        # benchmark por preset e resolução
-npm run capture -- --set release   # screenshots 4K das perspectivas
 ```
 
 Instalação no Wallpaper Engine: [docs/INSTALL.md](docs/INSTALL.md).
@@ -92,9 +89,9 @@ src/
   shaders/        GLSL (chunks + por sistema)
   wallpaper-engine/ WEBridge + properties.json (fonte única das propriedades)
   audio/ performance/
-scripts/   build/packaging, captura 4K, vídeo, benchmark, contact sheets, filmstrip
-tests/     suíte automatizada (puppeteer-core + Chrome local)
-screenshots/  capturas reais 4K, modos, eventos, vídeo 4K
+scripts/   build/packaging do Wallpaper Engine
+screenshots/  imagem de apresentação
+SYNAPSE_Setup.exe  instalador para Windows
 references/   referências originais (preservadas, fora do build)
 dist/      pasta final pronta para o Wallpaper Engine
 ```

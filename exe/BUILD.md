@@ -51,7 +51,7 @@ O script confere que a versão do `.exe` é a de `exe/VERSION`, gera a arte do a
 `exe/packaging/.cache/`, encontra o `ISCC.exe` (`-Iscc`, `%ISCC%`, Program Files ou
 `%LOCALAPPDATA%\Programs\Inno Setup 6`) e compila `exe/packaging/windows/synapse.iss`.
 
-Resultado: **`exe/installer/windows/SYNAPSE_Setup.exe`** (~47 MB) + `SYNAPSE_Setup.exe.sha256`.
+Resultado: **`SYNAPSE_Setup.exe`** (~47 MB) + `SYNAPSE_Setup.exe.sha256`.
 
 Conteúdo do instalador: só `SynapseWallpaper.exe` (que já embute o `dist/`, as Configurações e o runtime
 .NET), `THIRD_PARTY_LICENSES.md` e o bootstrapper do WebView2 (extraído só se o runtime faltar). Nada de
@@ -61,10 +61,10 @@ ferramentas de build.
 ### Publicar no GitHub Releases
 
 ```powershell
-gh release create v1.1.0 exe\installer\windows\SYNAPSE_Setup.exe exe\installer\windows\SYNAPSE_Setup.exe.sha256 --title "SYNAPSE 1.1.0" --notes-file <notas.md>
+gh release create v1.1.0 SYNAPSE_Setup.exe SYNAPSE_Setup.exe.sha256 --title "SYNAPSE 1.1.0" --notes-file <notas.md>
 ```
 
-`exe/installer/` fica fora do Git (`.gitignore`): o instalador é publicado como anexo da *release*.
+O instalador gerado fica na raiz do repositório e é versionado junto com o código; anexe-o também à *release*.
 
 ## Passo a passo manual
 
@@ -125,14 +125,13 @@ O autoteste é recusado (código 4) se o SYNAPSE já estiver aberto: feche-o ant
 exe/
   README.md  BUILD.md  CLAUDE.md  VERSION
   publish/SynapseWallpaper.exe          ← executável final
-  installer/windows/SYNAPSE_Setup.exe   ← instalador (gerado; fora do Git)
   scripts/build.ps1                     ← build completo
   packaging/windows/                    ← synapse.iss (Inno Setup), build-installer.ps1, arte do assistente
   packaging/.cache/                     ← downloads e área temporária do build (fora do Git)
   scripts/make-icon.mjs                 ← regenera assets/synapse.ico e PNGs (Chrome local)
   assets/                               ← ícone + miniaturas das Configurações
   docs/DECISIONS.md  LIMITATIONS.md  TEST_REPORT.md
-  test-results/                         ← relatórios e capturas dos autotestes
+  test-results/                         ← relatórios dos autotestes (só local, fora do Git)
   src/SynapseWallpaper/
     Program.cs                 instância única, IPC, verificação do WebView2
     SynapseApplication.cs      orquestração: superfícies, estados, pausas, recuperação, protocolo das Configurações

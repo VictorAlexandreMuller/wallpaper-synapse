@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Builds the Windows installer exe\installer\windows\SYNAPSE_Setup.exe (Inno Setup).
+  Builds the Windows installer SYNAPSE_Setup.exe (Inno Setup) at the repository root.
 
 .DESCRIPTION
   1. builds the app (exe\scripts\build.ps1: web build + dotnet publish) unless -SkipApp;
@@ -27,7 +27,7 @@ $here = $PSScriptRoot
 $exeDir = (Resolve-Path (Join-Path $here '..\..')).Path
 $cache = Join-Path $exeDir 'packaging\.cache'
 $iss = Join-Path $here 'synapse.iss'
-$out = Join-Path $exeDir 'installer\windows\SYNAPSE_Setup.exe'
+$out = Join-Path (Split-Path -Parent $exeDir) 'SYNAPSE_Setup.exe'
 $env:Path = [Environment]::GetEnvironmentVariable('Path', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('Path', 'User') + ';' + $env:Path
 
 function Step($text) { Write-Host "`n== $text ==" -ForegroundColor Cyan }

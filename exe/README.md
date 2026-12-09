@@ -17,7 +17,7 @@ WebGL 2 renderizado pela GPU a cada quadro, com todos os presets, modos visuais,
 
 ## Instalação
 
-Execute **`SYNAPSE_Setup.exe`** (gerado em `installer/windows/`; publicado nas *Releases* do GitHub) e
+Execute **`SYNAPSE_Setup.exe`** (na raiz do repositório; também nas *Releases* do GitHub) e
 siga o assistente:
 
 | Etapa / opção | Padrão | O que faz |

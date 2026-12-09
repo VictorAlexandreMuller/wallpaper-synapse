@@ -7,7 +7,7 @@ Native Windows 10/11 host for the SYNAPSE web wallpaper: C# / .NET 10 / WinForms
 ## Ground rules
 
 - All exe-specific work stays inside `exe/`. The final binary must be `exe/publish/SynapseWallpaper.exe`; the
-  installer `exe/installer/windows/SYNAPSE_Setup.exe` (git-ignored, shipped as a GitHub Release asset).
+  installer `SYNAPSE_Setup.exe` (at the repository root, committed and also attached to GitHub Releases).
 - **Never modify the web project to suit the exe.** The exe embeds `dist/` as-is; host-specific behaviour
   goes in `src/SynapseWallpaper/Web/host-bridge.js` (WE API emulation) or C#. The WE project must keep working.
 - **World Championship never gets a lower internal resolution** — not on battery, not with the user's own
@@ -30,7 +30,7 @@ hosts, packages or build paths for them, and keep the settings page / host-bridg
   manifest resources).
 - Version: single source **`exe/VERSION`** (read by the `.csproj` and by the installer script).
 - Installer: `powershell -ExecutionPolicy Bypass -File exe\packaging\windows\build-installer.ps1 [-SkipApp]` →
-  `exe/installer/windows/SYNAPSE_Setup.exe` (+ `.sha256`). Inno Setup 6.7.4 is installed per user in
+  `SYNAPSE_Setup.exe` (+ `.sha256`). Inno Setup 6.7.4 is installed per user in
   `%LOCALAPPDATA%\Programs\Inno Setup 6`. `synapse.iss` must stay UTF-8 **with BOM** (the script re-adds it).
   Per-user install (`PrivilegesRequired=lowest`, `/ALLUSERS` allowed), tasks `autostart` (checked) and
   `desktopicon` (unchecked), run-after-install checked. [Code] closes a running instance through the app's IPC

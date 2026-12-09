@@ -5,8 +5,19 @@ node_modules/
 **/obj/
 **/bin/
 
-# Instalador gerado (publicado como anexo das Releases do GitHub)
-exe/installer/
+# Ferramentas de teste e desenvolvimento (ficam só na cópia local)
+tests/
+screenshots/*
+!screenshots/synapse-presentation.preview.jpg
+.claude/launch.json
+scripts/bench.mjs
+scripts/capture.mjs
+scripts/contact-sheet.mjs
+scripts/convert-image.mjs
+scripts/extract-palette.mjs
+scripts/filmstrip.mjs
+scripts/probe-video.mjs
+scripts/record.mjs
 
 # Cache
 .cache/

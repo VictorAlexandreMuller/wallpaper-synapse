@@ -5,10 +5,10 @@ User-facing docs are in Portuguese under `docs/`; code and comments are in Engli
 
 - State, decisions and how to resume: `docs/CHECKPOINTS.md`. Unverified items: `docs/LIMITATIONS.md`.
 - Build: `npm run build` (tsc → vite IIFE bundle → `scripts/package-wallpaper.mjs` writes and validates `dist/`).
-- Tests: `npm test` runs `tests/run-tests.mjs` against `dist/` over `file://` on the real GPU via the
-  locally installed Chrome (puppeteer-core; never download a browser). Rebuild before testing.
-- Visual checks: `npm run capture -- --set review` (1080p JPEG previews in `screenshots/review/`),
-  compare with `references/` (never modify or redistribute the references).
+- The test suite (`tests/`), capture/benchmark/video scripts and `screenshots/` were removed from git on the
+  user's request (2026-12-09); they may still exist in a local copy (git-ignored). If present: `node
+  tests/run-tests.mjs` (real GPU, local Chrome via puppeteer-core; never download a browser), `node
+  scripts/capture.mjs --set review`. Never modify or redistribute `references/`.
 - WE user properties live in `src/wallpaper-engine/properties.json` only; `project.json` is generated.
 - Shader clock wraps every 4096 s: any new time-based shader frequency must be quantized (`quantizeHz`).
 - All randomness must be seeded (`src/core/random.ts`); no `Math.random()` outside `randomSeed()`.
@@ -24,8 +24,8 @@ Wallpaper Engine. Details and gotchas: **`exe/CLAUDE.md`**; user docs `exe/READM
 - All exe work stays in `exe/`; the binary is `exe/publish/SynapseWallpaper.exe`
   (`powershell -ExecutionPolicy Bypass -File exe\scripts\build.ps1` = `npm run build` + `dotnet publish`, in the
   .NET SDK container when no local SDK). Version: `exe/VERSION`.
-- Installer: `exe\packaging\windows\build-installer.ps1` (Inno Setup) → `exe/installer/windows/SYNAPSE_Setup.exe`
-  (per user, no UAC; autostart on by default, desktop shortcut off by default; git-ignored, published as a
+- Installer: `exe\packaging\windows\build-installer.ps1` (Inno Setup) → `SYNAPSE_Setup.exe`
+  (per user, no UAC; autostart on by default, desktop shortcut off by default; committed at the repository root, also published as a
   GitHub Release asset).
 - The exe embeds `dist/` unmodified. Never change the web build for the exe's sake: host behaviour lives in
   `exe/src/SynapseWallpaper/Web/host-bridge.js` (emulated WE API) and the C# code.

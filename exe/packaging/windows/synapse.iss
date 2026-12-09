@@ -3,7 +3,7 @@
 ; Build (from the repository root):
 ;   powershell -ExecutionPolicy Bypass -File exe\packaging\windows\build-installer.ps1
 ; Output:
-;   exe\installer\windows\SYNAPSE_Setup.exe
+;   SYNAPSE_Setup.exe at the repository root (committed; also attached to GitHub Releases)
 ;
 ; Installs the self-contained exe\publish\SynapseWallpaper.exe (the .NET runtime and the web build are
 ; inside it) per user, without administrator rights, in %LOCALAPPDATA%\Programs\SYNAPSE. The only
@@ -55,7 +55,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 ; Windows 10 1809 or newer (WebView2 requirement)
 MinVersion=10.0.17763
 
-OutputDir=..\..\installer\windows
+OutputDir=..\..\..
 OutputBaseFilename=SYNAPSE_Setup
 SetupIconFile=..\..\assets\synapse.ico
 UninstallDisplayIcon={app}\{#AppExe}
