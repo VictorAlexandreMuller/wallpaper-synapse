@@ -1,0 +1,51 @@
+23:49:23.675 [INFO] SYNAPSE 1.0.0 start [--selftest D:\aaDev\WALLPAPERS\bi\exe\test-results\selftest-soak-30min --seconds 1800] pid 5168, Microsoft Windows 10.0.26300, .NET 10.0.15
+23:49:23.703 [INFO] WebView2 Runtime 158.0.4370.61
+23:49:23.740 [INFO] web content: 18 embedded files
+23:49:23.820 [INFO] display on
+23:49:23.871 [INFO] WebView2 runtime 158.0.4370.61, data D:\aaDev\WALLPAPERS\bi\exe\test-results\selftest-soak-30min\data\local\WebView2
+23:49:23.907 [INFO] building surfaces (startup)
+23:49:23.910 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:49:24.667 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:49:24.868 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:49:25.120 [INFO] [1] hidden (deep pause)
+23:49:25.121 [INFO] [1] deep pause @60 fps — preparando (primeira execução)
+23:49:25.123 [INFO] [2] hidden (deep pause)
+23:49:25.123 [INFO] [2] deep pause @60 fps — preparando (primeira execução)
+23:49:30.037 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:49:30.043 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:49:32.191 [INFO] settings page pre-rendered (GPU shader cache warm-up) in 8317 ms: load 8, shown 47, controller ready 500, navigate 507, hello 5301, navigation completed 5380, section visual 5896, section flow 6168, section color 6423, section fx 6687, section events 6953, section interaction 7220, section performance 7498, section system 7769, section about 8027
+23:49:32.195 [INFO] [1] visible
+23:49:32.195 [INFO] [1] running @60 fps
+23:49:32.202 [INFO] [2] visible
+23:49:32.202 [INFO] [2] running @60 fps
+23:49:32.204 [INFO] desktop click forwarding on
+23:49:32.216 [WARN] Wallpaper Engine is running: its wallpaper shares the same desktop layer.
+23:49:32.230 [INFO] selftest PASS: wallpaper surfaces started and pages ready — "2 surface(s) in 0,0 s"
+23:49:32.245 [INFO] selftest PASS: monitor 1: window parented behind SHELLDLL_DefView (desktop icons) — {"mode":"ProgmanWorkerW","ancestry":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WorkerW[explorer]","Progman[explorer]"],"parentIsTarget":true,"windowVisible":true,"parentVisible":true,"progmanChildrenTopToBottom":"SHELLDLL_DefView \u003E WorkerW","containerBelowDesktopIcons":true,"indexAmongSiblings":"1 of 4 (0 = topmost)","siblingProcesses":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WPEDesktopCEFWindow[wallpaper64]","WPEVideoWallpaper[wallpaper64]"],"screenRect":[0,0,1920,1080],"cloaked":false,"monitor":"Monitor 1 (principal) \u2014 1920\u00D71080","monitorBounds":[0,0,1920,1080],"dpiScale":1,"controllerBounds":[1920,1080],"rasterizationScale":1,"forcedRenderSize":"native"}
+23:49:32.246 [INFO] selftest PASS: monitor 2: window parented behind SHELLDLL_DefView (desktop icons) — {"mode":"ProgmanWorkerW","ancestry":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WorkerW[explorer]","Progman[explorer]"],"parentIsTarget":true,"windowVisible":true,"parentVisible":true,"progmanChildrenTopToBottom":"SHELLDLL_DefView \u003E WorkerW","containerBelowDesktopIcons":true,"indexAmongSiblings":"0 of 4 (0 = topmost)","siblingProcesses":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WPEDesktopCEFWindow[wallpaper64]","WPEVideoWallpaper[wallpaper64]"],"screenRect":[-1280,0,1280,1024],"cloaked":false,"monitor":"Monitor 2 \u2014 1280\u00D71024","monitorBounds":[-1280,0,1280,1024],"dpiScale":1,"controllerBounds":[1280,1024],"rasterizationScale":1,"forcedRenderSize":"native"}
+23:52:48.891 [INFO] [1] paused @60 fps — pausa manual
+23:52:48.892 [INFO] [2] paused @60 fps — pausa manual
+23:52:48.892 [INFO] desktop click forwarding off
+23:52:50.311 [INFO] [1] running @60 fps
+23:52:50.311 [INFO] [2] running @60 fps
+23:52:50.312 [INFO] desktop click forwarding on
+23:52:52.967 [INFO] building surfaces (restart requested (settings))
+23:52:53.001 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:52:53.068 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:52:53.145 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:52:53.146 [INFO] [1] running @60 fps
+23:52:53.146 [INFO] [2] running @60 fps
+23:52:53.264 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:52:53.335 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:54:03.207 [INFO] building surfaces (restart requested (settings))
+23:54:03.236 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:54:03.300 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:54:03.369 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:54:03.370 [INFO] [1] running @60 fps
+23:54:03.370 [INFO] [2] running @60 fps
+23:54:03.468 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:54:03.536 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:54:19.117 [INFO] shutting down
+23:54:19.145 [INFO] desktop click forwarding off
+23:54:19.310 [INFO] shutdown complete in 193 ms
+23:54:19.314 [INFO] exit 0

@@ -1,0 +1,392 @@
+{
+  "contentrating": "Everyone",
+  "description": "SYNAPSE — The Architecture of Intelligence. A real-time, fully procedural 4K wallpaper: three binary data streams split into breathing optical fibres, photons travel through a computational nexus and write a living quantum matrix of thousands of 0/1 characters on dark reflective glass. Rare Neural Cascades, Data Reconstructions and Quantum Resonance events. No video loop, fully offline.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.086 0.408 0.910"
+      },
+      "preset": {
+        "order": 100,
+        "text": "Graphics preset",
+        "type": "combo",
+        "value": "ultra",
+        "options": [
+          {
+            "label": "ECO",
+            "value": "eco"
+          },
+          {
+            "label": "BALANCED",
+            "value": "balanced"
+          },
+          {
+            "label": "ULTRA",
+            "value": "ultra"
+          },
+          {
+            "label": "WORLD CHAMPIONSHIP (native 4K)",
+            "value": "championship"
+          }
+        ]
+      },
+      "visualmode": {
+        "order": 101,
+        "text": "Visual mode",
+        "type": "combo",
+        "value": "original",
+        "options": [
+          {
+            "label": "SYNAPSE ORIGINAL",
+            "value": "original"
+          },
+          {
+            "label": "OPTICAL INTELLIGENCE",
+            "value": "optical"
+          },
+          {
+            "label": "QUANTUM COMPUTATION",
+            "value": "quantum"
+          },
+          {
+            "label": "DEEP SPACE",
+            "value": "deepspace"
+          },
+          {
+            "label": "MONOCHROMATIC CYAN",
+            "value": "cyan"
+          },
+          {
+            "label": "GOLDEN COMPUTATION",
+            "value": "golden"
+          },
+          {
+            "label": "NEURAL MAGENTA",
+            "value": "magenta"
+          },
+          {
+            "label": "WORLD CHAMPIONSHIP",
+            "value": "championship"
+          }
+        ]
+      },
+      "cameramode": {
+        "order": 102,
+        "text": "Camera mode",
+        "type": "combo",
+        "value": "cinematic",
+        "options": [
+          {
+            "label": "CINEMATIC (slow drift between perspectives)",
+            "value": "cinematic"
+          },
+          {
+            "label": "STATIC",
+            "value": "static"
+          },
+          {
+            "label": "FRONTAL (reference 1)",
+            "value": "frontal"
+          },
+          {
+            "label": "PERSPECTIVE (reference 2)",
+            "value": "perspective"
+          },
+          {
+            "label": "INTERACTIVE (cursor parallax)",
+            "value": "interactive"
+          },
+          {
+            "label": "SHOWCASE (expressive)",
+            "value": "showcase"
+          }
+        ]
+      },
+      "cameramotion": {
+        "order": 103,
+        "text": "Camera motion amplitude (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "flowspeed": {
+        "order": 104,
+        "text": "Flow speed (%)",
+        "type": "slider",
+        "min": 20,
+        "max": 300,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "pulseintensity": {
+        "order": 105,
+        "text": "Pulse intensity (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 250,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "pulsefrequency": {
+        "order": 106,
+        "text": "Pulse frequency (%)",
+        "type": "slider",
+        "min": 10,
+        "max": 400,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "fibercount": {
+        "order": 107,
+        "text": "Optical fibres",
+        "type": "combo",
+        "value": "0",
+        "options": [
+          {
+            "label": "Follow preset",
+            "value": "0"
+          },
+          {
+            "label": "96",
+            "value": "96"
+          },
+          {
+            "label": "144",
+            "value": "144"
+          },
+          {
+            "label": "192",
+            "value": "192"
+          },
+          {
+            "label": "240",
+            "value": "240"
+          }
+        ]
+      },
+      "fibermotion": {
+        "order": 108,
+        "text": "Fibre breathing (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 300,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "matrixdensity": {
+        "order": 109,
+        "text": "Binary matrix density (%)",
+        "type": "slider",
+        "min": 20,
+        "max": 150,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "glyphrate": {
+        "order": 110,
+        "text": "Character update speed (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 400,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "cyanintensity": {
+        "order": 111,
+        "text": "Cyan channel (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "magentaintensity": {
+        "order": 112,
+        "text": "Magenta channel (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "goldintensity": {
+        "order": 113,
+        "text": "Gold channel (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "brightness": {
+        "order": 114,
+        "text": "Brightness (%)",
+        "type": "slider",
+        "min": 30,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "contrast": {
+        "order": 115,
+        "text": "Contrast (%)",
+        "type": "slider",
+        "min": 60,
+        "max": 150,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "reflections": {
+        "order": 116,
+        "text": "Reflections (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "bloom": {
+        "order": 117,
+        "text": "Bloom (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "atmosphere": {
+        "order": 118,
+        "text": "Atmosphere (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "depthoffield": {
+        "order": 119,
+        "text": "Depth of field (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "ambientparticles": {
+        "order": 120,
+        "text": "Ambient particles (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 200,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "quantumresonance": {
+        "order": 121,
+        "text": "Quantum Resonance",
+        "type": "bool",
+        "value": true
+      },
+      "neuralcascade": {
+        "order": 122,
+        "text": "Neural Cascade",
+        "type": "bool",
+        "value": true
+      },
+      "datareconstruction": {
+        "order": 123,
+        "text": "Data Reconstruction",
+        "type": "bool",
+        "value": true
+      },
+      "eventfrequency": {
+        "order": 124,
+        "text": "Special event frequency (%)",
+        "type": "slider",
+        "min": 25,
+        "max": 400,
+        "value": 100,
+        "editable": true,
+        "fraction": false
+      },
+      "microparallax": {
+        "order": 125,
+        "text": "Cursor micro-parallax",
+        "type": "bool",
+        "value": true
+      },
+      "interactivity": {
+        "order": 126,
+        "text": "Click interaction (double-click: Quantum Resonance)",
+        "type": "bool",
+        "value": true
+      },
+      "audioreactivity": {
+        "order": 127,
+        "text": "Audio reactivity",
+        "type": "bool",
+        "value": false
+      },
+      "audiosensitivity": {
+        "order": 128,
+        "text": "Audio sensitivity (%)",
+        "type": "slider",
+        "min": 10,
+        "max": 400,
+        "value": 100,
+        "editable": true,
+        "fraction": false,
+        "condition": "audioreactivity.value == true"
+      },
+      "powersaving": {
+        "order": 129,
+        "text": "Power saving (30 FPS, lighter effects)",
+        "type": "bool",
+        "value": false
+      },
+      "seed": {
+        "order": 130,
+        "text": "Random seed (0 = new every launch)",
+        "type": "slider",
+        "min": 0,
+        "max": 9999,
+        "value": 0,
+        "editable": true,
+        "fraction": false
+      },
+      "showstats": {
+        "order": 131,
+        "text": "Show performance overlay",
+        "type": "bool",
+        "value": false
+      }
+    },
+    "supportsaudioprocessing": true
+  },
+  "preview": "preview.jpg",
+  "title": "SYNAPSE — The Architecture of Intelligence",
+  "type": "web"
+}

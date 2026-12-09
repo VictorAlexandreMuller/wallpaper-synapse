@@ -1,0 +1,338 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "base": "file:///D:/aaDev/WALLPAPERS/bi/dist/index.html",
+  "date": "2026-12-09T00:08:19.657Z",
+  "shots": [
+    {
+      "name": "mode-original",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-original.png",
+      "ms": 2420,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 41,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 15,
+        "scheduled": 18,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 20"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-optical",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-optical.png",
+      "ms": 775,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 49,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 14,
+        "scheduled": 25,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 35"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-quantum",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-quantum.png",
+      "ms": 986,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 20,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 11,
+        "scheduled": 12,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 12"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-deepspace",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-deepspace.png",
+      "ms": 660,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 41,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 15,
+        "scheduled": 18,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 20"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-cyan",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-cyan.png",
+      "ms": 780,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 41,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 15,
+        "scheduled": 18,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 20"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-golden",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-golden.png",
+      "ms": 646,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 41,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 15,
+        "scheduled": 18,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 20"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-magenta",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-magenta.png",
+      "ms": 778,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 41,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 15,
+        "scheduled": 18,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 20"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    },
+    {
+      "name": "mode-championship",
+      "png": "D:\\aaDev\\WALLPAPERS\\bi\\screenshots\\modes\\mode-championship.png",
+      "ms": 775,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "stats": {
+        "fps": 60,
+        "frameMs": 16.7,
+        "p95": 0,
+        "cpuMs": 2,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 34,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 12,
+        "scheduled": 23,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:27 neural cascade @row 24"
+        ],
+        "now": 30.016666666667316
+      },
+      "logs": []
+    }
+  ]
+}

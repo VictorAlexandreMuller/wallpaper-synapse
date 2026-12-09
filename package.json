@@ -1,0 +1,25 @@
+{
+  "name": "synapse-wallpaper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SYNAPSE — The Architecture of Intelligence. Real-time 4K procedural web wallpaper for Wallpaper Engine.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node scripts/package-wallpaper.mjs",
+    "preview": "vite preview --port 4174",
+    "capture": "node scripts/capture.mjs",
+    "bench": "node scripts/bench.mjs",
+    "test": "node tests/run-tests.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

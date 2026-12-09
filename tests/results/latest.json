@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-09T00:10:11.341Z",
+  "base": "file:///D:/aaDev/WALLPAPERS/bi/dist/index.html",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "offline load + first frame",
+      "ok": true,
+      "ms": 1829,
+      "checks": [
+        {
+          "label": "frame is not black",
+          "ok": true,
+          "detail": "{\"mean\":0.11797848254658455,\"lit\":0.23945987654320988,\"white\":0,\"hash\":\"d1ddd418\"}"
+        },
+        {
+          "label": "frame is not blown out",
+          "ok": true,
+          "detail": "white 0.00 %"
+        },
+        {
+          "label": "photons in flight after 20 s",
+          "ok": true,
+          "detail": "23"
+        },
+        {
+          "label": "glyph count within 2,000–12,000",
+          "ok": true,
+          "detail": "9929"
+        },
+        {
+          "label": "fibres within 90–240",
+          "ok": true,
+          "detail": "192"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "Wallpaper Engine user properties",
+      "ok": true,
+      "ms": 364,
+      "checks": [
+        {
+          "label": "default preset → quality",
+          "ok": true,
+          "detail": "\"ultra\" vs \"ultra\""
+        },
+        {
+          "label": "default visualmode → mode",
+          "ok": true,
+          "detail": "\"original\" vs \"original\""
+        },
+        {
+          "label": "default cameramode → camera",
+          "ok": true,
+          "detail": "\"cinematic\" vs \"cinematic\""
+        },
+        {
+          "label": "default cameramotion → cameraMotion",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default flowspeed → flowSpeed",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default pulseintensity → pulseIntensity",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default pulsefrequency → pulseFrequency",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default fibercount → fiberCount",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "label": "default fibermotion → fiberMotion",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default matrixdensity → matrixDensity",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default glyphrate → glyphRate",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default cyanintensity → cyan",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default magentaintensity → magenta",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default goldintensity → gold",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default brightness → brightness",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default contrast → contrast",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default reflections → reflections",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default bloom → bloom",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default atmosphere → atmosphere",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default depthoffield → dof",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default ambientparticles → ambientParticles",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default quantumresonance → resonance",
+          "ok": true,
+          "detail": "true vs true"
+        },
+        {
+          "label": "default neuralcascade → cascade",
+          "ok": true,
+          "detail": "true vs true"
+        },
+        {
+          "label": "default datareconstruction → reconstruction",
+          "ok": true,
+          "detail": "true vs true"
+        },
+        {
+          "label": "default eventfrequency → eventFrequency",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default microparallax → parallax",
+          "ok": true,
+          "detail": "true vs true"
+        },
+        {
+          "label": "default interactivity → interactive",
+          "ok": true,
+          "detail": "true vs true"
+        },
+        {
+          "label": "default audioreactivity → audio",
+          "ok": true,
+          "detail": "false vs false"
+        },
+        {
+          "label": "default audiosensitivity → audioSensitivity",
+          "ok": true,
+          "detail": "1 vs 1"
+        },
+        {
+          "label": "default powersaving → powerSaving",
+          "ok": true,
+          "detail": "false vs false"
+        },
+        {
+          "label": "default seed → seed",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "label": "default showstats → showStats",
+          "ok": true,
+          "detail": "false vs false"
+        },
+        {
+          "label": "slider scale (150 % → 1.5)",
+          "ok": true,
+          "detail": "1.5"
+        },
+        {
+          "label": "combo visual mode",
+          "ok": true,
+          "detail": "golden"
+        },
+        {
+          "label": "structural rebuild: 96 fibres",
+          "ok": true,
+          "detail": "96"
+        },
+        {
+          "label": "bool toggle",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "FPS limit + pause (WE general properties)",
+      "ok": true,
+      "ms": 8305,
+      "checks": [
+        {
+          "label": "fps 30 limit respected",
+          "ok": true,
+          "detail": "30.0"
+        },
+        {
+          "label": "simulation stays real-time under the limit",
+          "ok": true,
+          "detail": "0.997"
+        },
+        {
+          "label": "paused: simulation frozen",
+          "ok": true,
+          "detail": "0.0000"
+        },
+        {
+          "label": "resumed without a time jump",
+          "ok": true,
+          "detail": "0.970"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "resolutions, aspect ratios and framing (no cropping)",
+      "ok": true,
+      "ms": 2873,
+      "checks": [
+        {
+          "label": "16:9 FHD 1920x1080: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.882"
+        },
+        {
+          "label": "16:9 FHD 1920x1080: renders",
+          "ok": true,
+          "detail": "mean 0.108 internal 1920×1080"
+        },
+        {
+          "label": "16:9 QHD 2560x1440: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.882"
+        },
+        {
+          "label": "16:9 QHD 2560x1440: renders",
+          "ok": true,
+          "detail": "mean 0.107 internal 2560×1440"
+        },
+        {
+          "label": "16:9 4K 3840x2160: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.882"
+        },
+        {
+          "label": "16:9 4K 3840x2160: renders",
+          "ok": true,
+          "detail": "mean 0.106 internal 3840×2160"
+        },
+        {
+          "label": "16:10 1920x1200: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.884"
+        },
+        {
+          "label": "16:10 1920x1200: renders",
+          "ok": true,
+          "detail": "mean 0.101 internal 1920×1200"
+        },
+        {
+          "label": "21:9 ultrawide 3440x1440: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.868"
+        },
+        {
+          "label": "21:9 ultrawide 3440x1440: renders",
+          "ok": true,
+          "detail": "mean 0.110 internal 3440×1440"
+        },
+        {
+          "label": "32:9 super-ultrawide 5120x1440: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.850"
+        },
+        {
+          "label": "32:9 super-ultrawide 5120x1440: renders",
+          "ok": true,
+          "detail": "mean 0.084 internal 5120×1440"
+        },
+        {
+          "label": "8K 7680x4320: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.882"
+        },
+        {
+          "label": "8K 7680x4320: renders",
+          "ok": true,
+          "detail": "mean 0.106 internal 7680×4320"
+        },
+        {
+          "label": "portrait 9:16 1080x1920: composition inside the frame in all 8 shots",
+          "ok": true,
+          "detail": "worst NDC 0.894"
+        },
+        {
+          "label": "portrait 9:16 1080x1920: renders",
+          "ok": true,
+          "detail": "mean 0.061 internal 1080×1920"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "quality presets (World Championship never downscales)",
+      "ok": true,
+      "ms": 472,
+      "checks": [
+        {
+          "label": "eco: renders, internal 2304×1296 (×0.60), 96 fibres, 3629 glyphs",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "balanced: renders, internal 3072×1728 (×0.80), 144 fibres, 6929 glyphs",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "ultra: renders, internal 3840×2160 (×1.00), 192 fibres, 9929 glyphs",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "championship: renders, internal 3840×2160 (×1.00), 240 fibres, 10529 glyphs",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "championship internal = native 3840×2160",
+          "ok": true,
+          "detail": "3840×2160"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "visual modes + smooth transitions",
+      "ok": true,
+      "ms": 591,
+      "checks": [
+        {
+          "label": "mode original: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.121 white 0.00 %"
+        },
+        {
+          "label": "mode optical: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.119 white 0.00 %"
+        },
+        {
+          "label": "mode quantum: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.118 white 0.00 %"
+        },
+        {
+          "label": "mode deepspace: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.081 white 0.01 %"
+        },
+        {
+          "label": "mode cyan: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.133 white 0.00 %"
+        },
+        {
+          "label": "mode golden: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.120 white 0.00 %"
+        },
+        {
+          "label": "mode magenta: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.103 white 0.00 %"
+        },
+        {
+          "label": "mode championship: visible, not blown out",
+          "ok": true,
+          "detail": "mean 0.126 white 0.00 %"
+        },
+        {
+          "label": "mode switch is gradual (≤ 3/255 mean change in one frame)",
+          "ok": true,
+          "detail": "1.00"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "events: resonance, cascade, reconstruction (no aggressive flash)",
+      "ok": true,
+      "ms": 656,
+      "checks": [
+        {
+          "label": "resonance logged",
+          "ok": true,
+          "detail": "0:20 QUANTUM RESONANCE"
+        },
+        {
+          "label": "resonance peak: < 4 % of pixels near white",
+          "ok": true,
+          "detail": "0.05 %"
+        },
+        {
+          "label": "resonance peak: mean luminance rises < 2.2×",
+          "ok": true,
+          "detail": "1.54×"
+        },
+        {
+          "label": "cascade produces photons",
+          "ok": true,
+          "detail": "38"
+        },
+        {
+          "label": "cascade + reconstruction logged",
+          "ok": true,
+          "detail": "0:42 data reconstruction 6×7 / 0:41 neural cascade @row 14 / 0:20 QUANTUM RESONANCE"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "WebGL context loss and recovery",
+      "ok": true,
+      "ms": 724,
+      "checks": [
+        {
+          "label": "context lost event received",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "context restored event received",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "renders again after recovery",
+          "ok": true,
+          "detail": "before 0.121 after 0.120"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "long run: 72 simulated minutes across the 4096 s clock wrap",
+      "ok": true,
+      "ms": 849,
+      "checks": [
+        {
+          "label": "simulated time passed the wrap period",
+          "ok": true,
+          "detail": "4320"
+        },
+        {
+          "label": "photon pool bounded",
+          "ok": true,
+          "detail": "71"
+        },
+        {
+          "label": "event queue bounded (< 4,000)",
+          "ok": true,
+          "detail": "71"
+        },
+        {
+          "label": "wave slots bounded (≤ 16)",
+          "ok": true,
+          "detail": "12"
+        },
+        {
+          "label": "GPU resources constant",
+          "ok": true,
+          "detail": "{\"geometries\":12,\"textures\":26}"
+        },
+        {
+          "label": "flow continues after the wrap (photons in flight)",
+          "ok": true,
+          "detail": "26,16,3,31"
+        },
+        {
+          "label": "renders after 72 min",
+          "ok": true,
+          "detail": "0.105"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "determinism (same seed → same state and image)",
+      "ok": true,
+      "ms": 629,
+      "checks": [
+        {
+          "label": "identical simulation state",
+          "ok": true,
+          "detail": "{\"photons\":16,\"scheduled\":11,\"waves\":6,\"log\":[\"0:19 neural cascade @row 8\"]} vs {\"photons\":16,\"scheduled\":11,\"waves\":6,\"log\":[\"0:19 neural cascade @row 8\"]}"
+        },
+        {
+          "label": "identical image",
+          "ok": true,
+          "detail": "7aa85ffd vs 7aa85ffd"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "audio reactivity (WE audio listener)",
+      "ok": true,
+      "ms": 149,
+      "checks": [
+        {
+          "label": "listener registered",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "bass reacts",
+          "ok": true,
+          "detail": "{\"bass\":0.7999842154174871,\"mid\":0.1939355673739363,\"level\":0.3757501617870016}"
+        },
+        {
+          "label": "decays when audio stops",
+          "ok": true,
+          "detail": "0.038"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "no GPU leaks across world rebuilds",
+      "ok": true,
+      "ms": 494,
+      "checks": [
+        {
+          "label": "geometries stable",
+          "ok": true,
+          "detail": "12 → 12"
+        },
+        {
+          "label": "textures stable",
+          "ok": true,
+          "detail": "26 → 26"
+        },
+        {
+          "label": "programs stable",
+          "ok": true,
+          "detail": "15 → 15"
+        },
+        {
+          "label": "no console errors / warnings",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "no remote requests (offline)",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1365 @@
+{
+  "startedAt": "2026-12-08T23:18:39",
+  "machine": {
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "cores": 12
+  },
+  "exe": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\publish\\SynapseWallpaper.exe",
+  "startupSeconds": 0.01,
+  "settingsWarmupMs": 8031,
+  "secondsFromProcessStartToReady": 8.69,
+  "webview2": "158.0.4370.61",
+  "browserArguments": "--disable-features=CalculateNativeWinOcclusion --force_high_performance_gpu --disable-background-networking --no-first-run",
+  "settings": {
+    "Monitor": "all",
+    "FpsLimit": 60,
+    "RenderResolution": "native",
+    "preset": "ultra"
+  },
+  "surfaces": [
+    {
+      "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+      "desktop": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "1 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "monitorBounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1920,
+          1080
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "native"
+      },
+      "stats": {
+        "fps": 59.99918791343975,
+        "frameMs": 16.666892249319947,
+        "p95": 16.799999999999272,
+        "cpuMs": 0.9995573235942665,
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 9929,
+        "fibers": 192,
+        "photons": 16,
+        "photonCapacity": 768,
+        "dropped": 0,
+        "waves": 5,
+        "scheduled": 9,
+        "quality": "ultra",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [],
+        "now": 13.733333333333595
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "Vendor": "Google Inc. (NVIDIA)",
+      "png": "monitor1.png",
+      "pngSize": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "monitor": "Monitor 2 \u2014 1280\u00D71024",
+      "desktop": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "0 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 2 \u2014 1280\u00D71024",
+        "monitorBounds": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1280,
+          1024
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "native"
+      },
+      "stats": {
+        "fps": 59.986989848186184,
+        "frameMs": 16.67028138152588,
+        "p95": 16.799999999999272,
+        "cpuMs": 0.9285291301001114,
+        "output": [
+          1280,
+          1024
+        ],
+        "internal": [
+          1280,
+          1024
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 9929,
+        "fibers": 192,
+        "photons": 26,
+        "photonCapacity": 768,
+        "dropped": 0,
+        "waves": 4,
+        "scheduled": 21,
+        "quality": "ultra",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [],
+        "now": 14.383333333333628
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "Vendor": "Google Inc. (NVIDIA)",
+      "png": "monitor2.png",
+      "pngSize": [
+        1280,
+        1024
+      ]
+    }
+  ],
+  "resourcesRunning": {
+    "windowSeconds": 5,
+    "cpuPercentOfMachine": 6.48,
+    "workingSetMB": 628.9,
+    "privateMB": 656.7,
+    "processes": [
+      {
+        "pid": 19488,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0.31,
+        "workingSetMB": 152.8,
+        "privateMB": 68.1
+      },
+      {
+        "pid": 1248,
+        "kind": "Renderer",
+        "cpuPercent": 1.3,
+        "workingSetMB": 78.5,
+        "privateMB": 37.3
+      },
+      {
+        "pid": 10060,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.5,
+        "privateMB": 7.4
+      },
+      {
+        "pid": 11792,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.7,
+        "privateMB": 12.8
+      },
+      {
+        "pid": 12124,
+        "kind": "Gpu",
+        "cpuPercent": 3.7,
+        "workingSetMB": 133.3,
+        "privateMB": 454.3
+      },
+      {
+        "pid": 16356,
+        "kind": "Browser",
+        "cpuPercent": 0,
+        "workingSetMB": 124.9,
+        "privateMB": 39.7
+      },
+      {
+        "pid": 17800,
+        "kind": "Renderer",
+        "cpuPercent": 1.17,
+        "workingSetMB": 78.3,
+        "privateMB": 37
+      }
+    ]
+  },
+  "resourcesPaused": {
+    "windowSeconds": 4,
+    "cpuPercentOfMachine": 0.85,
+    "workingSetMB": 623.8,
+    "privateMB": 600.8,
+    "processes": [
+      {
+        "pid": 19488,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0.13,
+        "workingSetMB": 155.2,
+        "privateMB": 70.3
+      },
+      {
+        "pid": 1248,
+        "kind": "Renderer",
+        "cpuPercent": 0.33,
+        "workingSetMB": 75.2,
+        "privateMB": 31.6
+      },
+      {
+        "pid": 10060,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.5,
+        "privateMB": 7.4
+      },
+      {
+        "pid": 11792,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.6,
+        "privateMB": 12.6
+      },
+      {
+        "pid": 12124,
+        "kind": "Gpu",
+        "cpuPercent": 0,
+        "workingSetMB": 132.3,
+        "privateMB": 407.9
+      },
+      {
+        "pid": 16356,
+        "kind": "Browser",
+        "cpuPercent": 0,
+        "workingSetMB": 125.1,
+        "privateMB": 39.5
+      },
+      {
+        "pid": 17800,
+        "kind": "Renderer",
+        "cpuPercent": 0.39,
+        "workingSetMB": 74.9,
+        "privateMB": 31.5
+      }
+    ]
+  },
+  "resourcesDeepPause": {
+    "windowSeconds": 4,
+    "cpuPercentOfMachine": 0.16,
+    "workingSetMB": 488,
+    "privateMB": 513.8,
+    "processes": [
+      {
+        "pid": 19488,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0.13,
+        "workingSetMB": 155.4,
+        "privateMB": 71.2
+      },
+      {
+        "pid": 1248,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 16.9,
+        "privateMB": 29.3
+      },
+      {
+        "pid": 10060,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.5,
+        "privateMB": 7.4
+      },
+      {
+        "pid": 11792,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.8,
+        "privateMB": 12.6
+      },
+      {
+        "pid": 12124,
+        "kind": "Gpu",
+        "cpuPercent": 0,
+        "workingSetMB": 112.1,
+        "privateMB": 326.4
+      },
+      {
+        "pid": 16356,
+        "kind": "Browser",
+        "cpuPercent": 0.03,
+        "workingSetMB": 125.5,
+        "privateMB": 39.4
+      },
+      {
+        "pid": 17800,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 17,
+        "privateMB": 27.5
+      }
+    ]
+  },
+  "activityMonitor": {
+    "desktopFocused": false,
+    "foreground": "SDL_app [pxgme]",
+    "power": "PowerInfo { OnBattery = False, EnergySaver = False, BatteryPercent = 100, SavingPower = False }",
+    "cover": [
+      {
+        "Label": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "cover": "Maximized"
+      },
+      {
+        "Label": "Monitor 2 \u2014 1280\u00D71024",
+        "cover": "Maximized"
+      }
+    ]
+  },
+  "settingsOpening": {
+    "openSyncMs": 31,
+    "timeline": [
+      {
+        "step": "load",
+        "ms": 6
+      },
+      {
+        "step": "shown",
+        "ms": 33
+      },
+      {
+        "step": "controller ready",
+        "ms": 87
+      },
+      {
+        "step": "navigate",
+        "ms": 87
+      },
+      {
+        "step": "hello",
+        "ms": 144
+      },
+      {
+        "step": "navigation completed",
+        "ms": 280
+      }
+    ],
+    "stalls": []
+  },
+  "settingsSections": [
+    {
+      "id": "visual",
+      "png": "settings-visual.png",
+      "info": "{\u0022controls\u0022:14,\u0022title\u0022:\u0022Visual\u0022}"
+    },
+    {
+      "id": "flow",
+      "png": "settings-flow.png",
+      "info": "{\u0022controls\u0022:7,\u0022title\u0022:\u0022Fluxo de informa\u00E7\u00E3o\u0022}"
+    },
+    {
+      "id": "color",
+      "png": "settings-color.png",
+      "info": "{\u0022controls\u0022:5,\u0022title\u0022:\u0022Cor\u0022}"
+    },
+    {
+      "id": "fx",
+      "png": "settings-fx.png",
+      "info": "{\u0022controls\u0022:5,\u0022title\u0022:\u0022Efeitos cinematogr\u00E1ficos\u0022}"
+    },
+    {
+      "id": "events",
+      "png": "settings-events.png",
+      "info": "{\u0022controls\u0022:4,\u0022title\u0022:\u0022Eventos especiais\u0022}"
+    },
+    {
+      "id": "interaction",
+      "png": "settings-interaction.png",
+      "info": "{\u0022controls\u0022:4,\u0022title\u0022:\u0022Intera\u00E7\u00E3o e \u00E1udio\u0022}"
+    },
+    {
+      "id": "performance",
+      "png": "settings-performance.png",
+      "info": "{\u0022controls\u0022:10,\u0022title\u0022:\u0022Desempenho\u0022}"
+    },
+    {
+      "id": "system",
+      "png": "settings-system.png",
+      "info": "{\u0022controls\u0022:3,\u0022title\u0022:\u0022Sistema\u0022}"
+    },
+    {
+      "id": "about",
+      "png": "settings-about.png",
+      "info": "{\u0022controls\u0022:0,\u0022title\u0022:\u0022Sobre\u0022}"
+    }
+  ],
+  "fpsAroundSettingsWindow": {
+    "before": {
+      "monitor1": [
+        60,
+        60
+      ],
+      "monitor2": [
+        60,
+        60
+      ]
+    },
+    "open": {
+      "monitor1": [
+        60,
+        60
+      ],
+      "monitor2": [
+        60,
+        60
+      ]
+    },
+    "closed": {
+      "monitor1": [
+        55.9,
+        59.3
+      ],
+      "monitor2": [
+        56.1,
+        59.4
+      ]
+    },
+    "openingIntervalsMs": [
+      16.8,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.5,
+      16.7,
+      16.5,
+      16.9,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.5,
+      16.9,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.5,
+      16.8,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.7,
+      16.5,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.5,
+      16.7,
+      16.8,
+      16.5,
+      16.9,
+      16.7,
+      16.5,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.5,
+      16.8,
+      16.5,
+      16.9,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.5,
+      16.8,
+      16.6,
+      16.8,
+      16.5,
+      16.8,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.8,
+      16.5,
+      16.6,
+      16.8,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.9,
+      16.5,
+      16.8,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.8,
+      16.6,
+      16.7,
+      16.5,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.8,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.6,
+      16.6,
+      16.7,
+      16.8,
+      16.6,
+      16.7,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.5,
+      16.8,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.8,
+      16.7,
+      16.4,
+      16.8,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.5,
+      16.7,
+      16.8,
+      16.6,
+      16.6,
+      16.8,
+      16.8,
+      16.5,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.7,
+      16.6,
+      16.8,
+      16.5,
+      16.7,
+      16.8,
+      16.6,
+      16.7
+    ],
+    "steadyIntervalsMs": [
+      16.4,
+      16.8,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.5,
+      16.6,
+      16.9,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.5,
+      16.9,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.5,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.5,
+      16.8,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.5,
+      16.6,
+      16.8,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.7,
+      16.5,
+      16.7,
+      16.8,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.8,
+      16.5,
+      16.7,
+      16.8,
+      16.5,
+      16.8,
+      16.6,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.6,
+      16.9,
+      16.5,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.5,
+      16.6,
+      16.8,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.9,
+      16.4,
+      16.8,
+      16.7,
+      16.6,
+      16.6,
+      16.8,
+      16.6,
+      16.6,
+      16.9,
+      16.5,
+      16.7,
+      16.7,
+      16.8,
+      16.5,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.5,
+      16.7,
+      16.9,
+      16.5,
+      16.7,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.6,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.8,
+      16.6,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.6,
+      16.7,
+      16.6,
+      16.7,
+      16.7,
+      16.6,
+      16.8,
+      16.6,
+      16.7,
+      16.7,
+      16.7,
+      16.6,
+      16.7,
+      16.6,
+      16.8,
+      16.7
+    ]
+  },
+  "autostartRestoredTo": null,
+  "checks": [
+    {
+      "check": "wallpaper surfaces started and pages ready",
+      "pass": true,
+      "detail": "2 surface(s) in 0,0 s"
+    },
+    {
+      "check": "monitor 1: window parented behind SHELLDLL_DefView (desktop icons)",
+      "pass": true,
+      "detail": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "1 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "monitorBounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1920,
+          1080
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "native"
+      }
+    },
+    {
+      "check": "monitor 2: window parented behind SHELLDLL_DefView (desktop icons)",
+      "pass": true,
+      "detail": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "0 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 2 \u2014 1280\u00D71024",
+        "monitorBounds": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1280,
+          1024
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "native"
+      }
+    },
+    {
+      "check": "monitor 1: WebGL 2 on the hardware GPU",
+      "pass": true,
+      "detail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "check": "monitor 1: render output = 1920\u00D71080",
+      "pass": true,
+      "detail": {
+        "output": [
+          1920,
+          1080
+        ],
+        "internal": [
+          1920,
+          1080
+        ],
+        "quality": "ultra"
+      }
+    },
+    {
+      "check": "monitor 1: animating (fps \u003E 0, photons in flight, glyphs, fibres)",
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "photons": 16,
+        "glyphs": 9929,
+        "fibers": 192
+      }
+    },
+    {
+      "check": "monitor 1: frame rate follows the limit (60 fps)",
+      "pass": true,
+      "detail": 60
+    },
+    {
+      "check": "monitor 1: capture of the WebView2 output",
+      "pass": true,
+      "detail": {
+        "png": "monitor1.png",
+        "size": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "check": "monitor 1: no console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "monitor 2: WebGL 2 on the hardware GPU",
+      "pass": true,
+      "detail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "check": "monitor 2: render output = 1280\u00D71024",
+      "pass": true,
+      "detail": {
+        "output": [
+          1280,
+          1024
+        ],
+        "internal": [
+          1280,
+          1024
+        ],
+        "quality": "ultra"
+      }
+    },
+    {
+      "check": "monitor 2: animating (fps \u003E 0, photons in flight, glyphs, fibres)",
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "photons": 26,
+        "glyphs": 9929,
+        "fibers": 192
+      }
+    },
+    {
+      "check": "monitor 2: frame rate follows the limit (60 fps)",
+      "pass": true,
+      "detail": 60
+    },
+    {
+      "check": "monitor 2: capture of the WebView2 output",
+      "pass": true,
+      "detail": {
+        "png": "monitor2.png",
+        "size": [
+          1280,
+          1024
+        ]
+      }
+    },
+    {
+      "check": "monitor 2: no console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "pause freezes the simulation",
+      "pass": true,
+      "detail": {
+        "p1": 19.850000000000154,
+        "p2": 19.850000000000154
+      }
+    },
+    {
+      "check": "resume continues without a time jump",
+      "pass": true,
+      "detail": {
+        "p2": 19.850000000000154,
+        "p3": 21.85000000000004
+      }
+    },
+    {
+      "check": "deep pause hides the pages",
+      "pass": true,
+      "detail": [
+        "teste de pausa profunda",
+        "teste de pausa profunda"
+      ]
+    },
+    {
+      "check": "wallpaper resumes after deep pause",
+      "pass": true,
+      "detail": {
+        "d1": 24.866666666666536,
+        "d2": 26.383333333333116
+      }
+    },
+    {
+      "check": "offline: no request left the app",
+      "pass": true,
+      "detail": {
+        "blocked": 0,
+        "last": null
+      }
+    },
+    {
+      "check": "settings are written to disk",
+      "pass": true,
+      "detail": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\test-results\\selftest-full\\data\\settings\\settings.json"
+    },
+    {
+      "check": "recovery: wallpaper rebuilt automatically after its window was destroyed",
+      "pass": true,
+      "detail": {
+        "destroyed": true,
+        "rebuilt": true,
+        "attachedBehindIcons": true,
+        "seconds": 2,
+        "BrokenReason": "host window destroyed (Explorer restarted?)"
+      }
+    },
+    {
+      "check": "start paused: first frame drawn, then frozen",
+      "pass": true,
+      "detail": {
+        "now1": 0.016666666666666666,
+        "now2": 0.016666666666666666,
+        "brightPixelFraction": 0.0901,
+        "png": "start-paused.png"
+      }
+    },
+    {
+      "check": "start paused: resumes when unpaused",
+      "pass": true,
+      "detail": {
+        "before": 0.016666666666666666,
+        "after": 2.0166666666666644
+      }
+    },
+    {
+      "check": "fullscreen window on monitor 2: that monitor pauses (deep pause)",
+      "pass": true,
+      "detail": "app em tela cheia"
+    },
+    {
+      "check": "fullscreen: the other monitors keep animating",
+      "pass": true,
+      "detail": {
+        "otherA": 3.0666666666666607,
+        "otherB": 4.0666666666666575
+      }
+    },
+    {
+      "check": "fullscreen closed: wallpaper resumes",
+      "pass": true,
+      "detail": {
+        "t1": 4.572167999999989,
+        "t2": 5.572167999999985
+      }
+    },
+    {
+      "check": "settings window opens and receives the state",
+      "pass": true,
+      "detail": "SYNAPSE \u2014 Configura\u00E7\u00F5es"
+    },
+    {
+      "check": "settings: every section renders",
+      "pass": true,
+      "detail": [
+        {
+          "id": "visual",
+          "png": "settings-visual.png",
+          "info": "{\u0022controls\u0022:14,\u0022title\u0022:\u0022Visual\u0022}"
+        },
+        {
+          "id": "flow",
+          "png": "settings-flow.png",
+          "info": "{\u0022controls\u0022:7,\u0022title\u0022:\u0022Fluxo de informa\u00E7\u00E3o\u0022}"
+        },
+        {
+          "id": "color",
+          "png": "settings-color.png",
+          "info": "{\u0022controls\u0022:5,\u0022title\u0022:\u0022Cor\u0022}"
+        },
+        {
+          "id": "fx",
+          "png": "settings-fx.png",
+          "info": "{\u0022controls\u0022:5,\u0022title\u0022:\u0022Efeitos cinematogr\u00E1ficos\u0022}"
+        },
+        {
+          "id": "events",
+          "png": "settings-events.png",
+          "info": "{\u0022controls\u0022:4,\u0022title\u0022:\u0022Eventos especiais\u0022}"
+        },
+        {
+          "id": "interaction",
+          "png": "settings-interaction.png",
+          "info": "{\u0022controls\u0022:4,\u0022title\u0022:\u0022Intera\u00E7\u00E3o e \u00E1udio\u0022}"
+        },
+        {
+          "id": "performance",
+          "png": "settings-performance.png",
+          "info": "{\u0022controls\u0022:10,\u0022title\u0022:\u0022Desempenho\u0022}"
+        },
+        {
+          "id": "system",
+          "png": "settings-system.png",
+          "info": "{\u0022controls\u0022:3,\u0022title\u0022:\u0022Sistema\u0022}"
+        },
+        {
+          "id": "about",
+          "png": "settings-about.png",
+          "info": "{\u0022controls\u0022:0,\u0022title\u0022:\u0022Sobre\u0022}"
+        }
+      ]
+    },
+    {
+      "check": "settings: FPS limit changed in the page reaches the wallpaper",
+      "pass": true,
+      "detail": {
+        "limit": 30,
+        "measuredFps": 30.1
+      }
+    },
+    {
+      "check": "settings: no script errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "settings window open: wallpaper keeps its frame rate (steady state, last 240 frames)",
+      "pass": true,
+      "detail": {
+        "maxIntervalMs": 16.9,
+        "frames": 240
+      }
+    },
+    {
+      "check": "settings window opening: wallpaper hitch below 250 ms",
+      "pass": true,
+      "detail": {
+        "worstIntervalMs": 16.9,
+        "framesOver25ms": 0
+      }
+    },
+    {
+      "check": "settings window closes and is released",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "autostart: HKCU Run value written",
+      "pass": true,
+      "detail": "\u0022D:\\aaDev\\WALLPAPERS\\bi\\exe\\publish\\SynapseWallpaper.exe\u0022 --autostart"
+    },
+    {
+      "check": "autostart: HKCU Run value removed",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "passed": 36,
+  "failed": 0,
+  "durationSeconds": 91.3,
+  "log": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\test-results\\selftest-full\\data\\local\\logs\\synapse-20261208.log"
+}

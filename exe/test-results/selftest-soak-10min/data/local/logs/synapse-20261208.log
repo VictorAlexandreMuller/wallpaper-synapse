@@ -1,0 +1,114 @@
+23:36:59.028 [INFO] SYNAPSE 1.0.0 start [--selftest D:\aaDev\WALLPAPERS\bi\exe\test-results\selftest-soak-10min --seconds 600] pid 17424, Microsoft Windows 10.0.26300, .NET 10.0.15
+23:36:59.077 [INFO] WebView2 Runtime 158.0.4370.61
+23:36:59.130 [INFO] web content: 18 embedded files
+23:36:59.269 [INFO] display on
+23:36:59.341 [INFO] WebView2 runtime 158.0.4370.61, data D:\aaDev\WALLPAPERS\bi\exe\test-results\selftest-soak-10min\data\local\WebView2
+23:36:59.400 [INFO] building surfaces (startup)
+23:36:59.406 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:37:00.181 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:37:00.429 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:37:00.656 [INFO] [1] hidden (deep pause)
+23:37:00.658 [INFO] [1] deep pause @60 fps — preparando (primeira execução)
+23:37:00.660 [INFO] [2] hidden (deep pause)
+23:37:00.660 [INFO] [2] deep pause @60 fps — preparando (primeira execução)
+23:37:05.619 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:37:05.626 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:37:07.518 [INFO] settings page pre-rendered (GPU shader cache warm-up) in 8173 ms: load 16, shown 71, controller ready 602, navigate 612, hello 5105, navigation completed 5382, section visual 5733, section flow 5997, section color 6257, section fx 6528, section events 6795, section interaction 7063, section performance 7338, section system 7609, section about 7868
+23:37:07.524 [INFO] [1] visible
+23:37:07.524 [INFO] [1] running @60 fps
+23:37:07.535 [INFO] [2] visible
+23:37:07.535 [INFO] [2] running @60 fps
+23:37:07.538 [INFO] desktop click forwarding on
+23:37:07.553 [WARN] Wallpaper Engine is running: its wallpaper shares the same desktop layer.
+23:37:07.573 [INFO] selftest PASS: wallpaper surfaces started and pages ready — "2 surface(s) in 0,0 s"
+23:37:07.597 [INFO] selftest PASS: monitor 1: window parented behind SHELLDLL_DefView (desktop icons) — {"mode":"ProgmanWorkerW","ancestry":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WorkerW[explorer]","Progman[explorer]"],"parentIsTarget":true,"windowVisible":true,"parentVisible":true,"progmanChildrenTopToBottom":"SHELLDLL_DefView \u003E WorkerW","containerBelowDesktopIcons":true,"indexAmongSiblings":"1 of 4 (0 = topmost)","siblingProcesses":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WPEDesktopCEFWindow[wallpaper64]","WPEVideoWallpaper[wallpaper64]"],"screenRect":[0,0,1920,1080],"cloaked":false,"monitor":"Monitor 1 (principal) \u2014 1920\u00D71080","monitorBounds":[0,0,1920,1080],"dpiScale":1,"controllerBounds":[1920,1080],"rasterizationScale":1,"forcedRenderSize":"native"}
+23:37:07.600 [INFO] selftest PASS: monitor 2: window parented behind SHELLDLL_DefView (desktop icons) — {"mode":"ProgmanWorkerW","ancestry":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WorkerW[explorer]","Progman[explorer]"],"parentIsTarget":true,"windowVisible":true,"parentVisible":true,"progmanChildrenTopToBottom":"SHELLDLL_DefView \u003E WorkerW","containerBelowDesktopIcons":true,"indexAmongSiblings":"0 of 4 (0 = topmost)","siblingProcesses":["WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]","WPEDesktopCEFWindow[wallpaper64]","WPEVideoWallpaper[wallpaper64]"],"screenRect":[-1280,0,1280,1024],"cloaked":false,"monitor":"Monitor 2 \u2014 1280\u00D71024","monitorBounds":[-1280,0,1280,1024],"dpiScale":1,"controllerBounds":[1280,1024],"rasterizationScale":1,"forcedRenderSize":"native"}
+23:47:07.669 [INFO] selftest PASS: stability over 600 s: frame rate holds and memory does not grow — {"fpsMin":60,"fpsMax":60.1,"privateMBEarly":678,"privateMBLate":729,"samples":20}
+23:47:08.217 [INFO] selftest PASS: monitor 1: WebGL 2 on the hardware GPU — "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+23:47:08.218 [INFO] selftest PASS: monitor 1: render output = 1920×1080 — {"output":[1920,1080],"internal":[1920,1080],"quality":"ultra"}
+23:47:08.220 [INFO] selftest PASS: monitor 1: animating (fps > 0, photons in flight, glyphs, fibres) — {"fps":60,"photons":28,"glyphs":9929,"fibers":192}
+23:47:08.220 [INFO] selftest PASS: monitor 1: frame rate follows the limit (60 fps) — 60
+23:47:08.220 [INFO] selftest PASS: monitor 1: capture of the WebView2 output — {"png":"monitor1.png","size":[1920,1080]}
+23:47:08.221 [INFO] selftest PASS: monitor 1: no console errors — []
+23:47:08.558 [INFO] selftest PASS: monitor 2: WebGL 2 on the hardware GPU — "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+23:47:08.559 [INFO] selftest PASS: monitor 2: render output = 1280×1024 — {"output":[1280,1024],"internal":[1280,1024],"quality":"ultra"}
+23:47:08.559 [INFO] selftest PASS: monitor 2: animating (fps > 0, photons in flight, glyphs, fibres) — {"fps":60,"photons":39,"glyphs":9929,"fibers":192}
+23:47:08.559 [INFO] selftest PASS: monitor 2: frame rate follows the limit (60 fps) — 60
+23:47:08.559 [INFO] selftest PASS: monitor 2: capture of the WebView2 output — {"png":"monitor2.png","size":[1280,1024]}
+23:47:08.559 [INFO] selftest PASS: monitor 2: no console errors — []
+23:47:13.603 [INFO] [1] paused @60 fps — pausa manual
+23:47:13.603 [INFO] [2] paused @60 fps — pausa manual
+23:47:13.604 [INFO] desktop click forwarding off
+23:47:16.641 [INFO] selftest PASS: pause freezes the simulation — {"p1":604.7999999997786,"p2":604.7999999997786}
+23:47:20.666 [INFO] [1] running @60 fps
+23:47:20.666 [INFO] [2] running @60 fps
+23:47:20.667 [INFO] desktop click forwarding on
+23:47:22.672 [INFO] selftest PASS: resume continues without a time jump — {"p2":604.7999999997786,"p3":606.7999999997768}
+23:47:22.674 [INFO] [1] hidden (deep pause)
+23:47:22.674 [INFO] [1] deep pause @60 fps — teste de pausa profunda
+23:47:22.676 [INFO] [2] hidden (deep pause)
+23:47:22.676 [INFO] [2] deep pause @60 fps — teste de pausa profunda
+23:47:22.678 [INFO] desktop click forwarding off
+23:47:25.674 [INFO] [1] renderer suspended: True
+23:47:25.700 [INFO] [2] renderer suspended: True
+23:47:32.717 [INFO] selftest PASS: deep pause hides the pages — ["teste de pausa profunda","teste de pausa profunda"]
+23:47:32.719 [INFO] [1] visible
+23:47:32.719 [INFO] [1] running @60 fps
+23:47:32.724 [INFO] [2] visible
+23:47:32.724 [INFO] [2] running @60 fps
+23:47:32.725 [INFO] desktop click forwarding on
+23:47:37.253 [INFO] selftest PASS: wallpaper resumes after deep pause — {"d1":609.8333333331074,"d2":611.333333333106}
+23:47:37.255 [INFO] [1] running @30 fps — economia de energia do Windows
+23:47:37.255 [INFO] [2] running @30 fps — economia de energia do Windows
+23:47:41.261 [INFO] selftest PASS: energy saver: power saving applied (30 fps, reduced internal resolution) — {"quality":"ultra","output":[1920,1080],"internal":[1440,810],"fps":30,"reason":"economia de energia do Windows"}
+23:47:41.261 [INFO] [1] running @60 fps
+23:47:41.261 [INFO] [2] running @60 fps
+23:47:43.765 [INFO] selftest PASS: offline: no request left the app — {"blocked":0,"last":null}
+23:47:44.989 [INFO] selftest PASS: settings are written to disk — "D:\\aaDev\\WALLPAPERS\\bi\\exe\\test-results\\selftest-soak-10min\\data\\settings\\settings.json"
+23:47:44.995 [WARN] [1] surface broken: host window destroyed (Explorer restarted?)
+23:47:45.001 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.270 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.317 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.364 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.412 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.459 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.506 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.554 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.602 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.648 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.789 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:45.836 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:46.306 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:46.354 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:46.401 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:46.448 [WARN] post failed: CoreWebView2 members cannot be accessed after the WebView2 control is disposed.
+23:47:46.496 [INFO] building surfaces (surface broken: host window destroyed (Explorer restarted?))
+23:47:46.521 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:47:46.764 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:47:46.882 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:47:46.917 [INFO] [1] running @60 fps
+23:47:46.918 [INFO] [2] running @60 fps
+23:47:47.025 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:47:47.113 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:47:47.275 [INFO] selftest PASS: recovery: wallpaper rebuilt automatically after its window was destroyed — {"destroyed":true,"rebuilt":true,"attachedBehindIcons":true,"seconds":2.3,"BrokenReason":"host window destroyed (Explorer restarted?)"}
+23:47:48.789 [INFO] [1] paused @60 fps — pausa manual
+23:47:48.789 [INFO] [2] paused @60 fps — pausa manual
+23:47:48.790 [INFO] desktop click forwarding off
+23:47:48.900 [INFO] building surfaces (restart requested (self-test: start paused))
+23:47:48.937 [INFO] desktop layer: ProgmanWorkerW, parent 0x2022A [WorkerW]
+23:47:49.045 [INFO] [1] surface started 1920×1080 @1x, https://synapse.example/wallpaper/index.html
+23:47:49.128 [INFO] [2] surface started 1280×1024 @1x, https://synapse.example/wallpaper/index.html
+23:47:49.129 [INFO] [1] paused @60 fps — pausa manual
+23:47:49.129 [INFO] [2] paused @60 fps — pausa manual
+23:47:49.244 [INFO] [1] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1920×1080 css @ dpr 1
+23:47:49.295 [INFO] [2] wallpaper ready — WebGL: ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11) (Google Inc. (NVIDIA)), page 1280×1024 css @ dpr 1
+23:47:53.918 [INFO] selftest PASS: start paused: first frame drawn, then frozen — {"now1":0.016666666666666666,"now2":0.016666666666666666,"brightPixelFraction":0.092,"png":"start-paused.png"}
+23:47:53.919 [INFO] [1] running @60 fps
+23:47:53.919 [INFO] [2] running @60 fps
+23:47:53.920 [INFO] desktop click forwarding on
+23:47:55.929 [INFO] selftest PASS: start paused: resumes when unpaused — {"before":0.016666666666666666,"after":2.10663333333333}
+23:47:55.950 [INFO] selftest finished: ALL PASSED (26 passed, 0 failed)
+23:47:55.950 [INFO] shutting down
+23:47:55.952 [INFO] desktop click forwarding off
+23:47:55.994 [INFO] shutdown complete in 43 ms
+23:47:55.996 [INFO] exit 0

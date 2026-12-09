@@ -1,0 +1,89 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    SYNAPSE standalone desktop wallpaper (Windows 10/11 x64).
+    Hosts the unmodified Wallpaper Engine web build (../../../dist) in WebView2 behind the desktop
+    icons. The web files are embedded as resources, so the published app is a single .exe.
+    Build: exe/scripts/build.ps1 (runs the web build first, then dotnet publish into exe/publish).
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Synapse.Desktop</RootNamespace>
+    <AssemblyName>SynapseWallpaper</AssemblyName>
+    <ApplicationIcon>..\..\assets\synapse.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <Version>1.0.0</Version>
+    <Product>SYNAPSE — The Architecture of Intelligence</Product>
+    <AssemblyTitle>SYNAPSE Wallpaper</AssemblyTitle>
+    <Description>SYNAPSE live 3D wallpaper for Windows (standalone, no Wallpaper Engine required)</Description>
+    <Company>SYNAPSE</Company>
+    <Copyright>SYNAPSE project</Copyright>
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+
+    <!-- Release x64, self-contained single file: no .NET install needed on the target PC. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <SatelliteResourceLanguages>en;pt-BR</SatelliteResourceLanguages>
+    <DebugType>embedded</DebugType>
+    <PublishReferencesDocumentationFiles>false</PublishReferencesDocumentationFiles>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <InvariantGlobalization>false</InvariantGlobalization>
+
+    <!-- Web build of the wallpaper (shared with the Wallpaper Engine package; never modified here). -->
+    <SynapseRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..\..\'))</SynapseRoot>
+    <SynapseWebDist>$(SynapseRoot)dist\</SynapseWebDist>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Wallpaper (production web build, loaded as https://synapse.example/wallpaper/index.html) -->
+    <EmbeddedResource Include="$(SynapseWebDist)index.html" LogicalName="web/wallpaper/index.html" />
+    <EmbeddedResource Include="$(SynapseWebDist)assets\synapse.js" LogicalName="web/wallpaper/assets/synapse.js" />
+    <!-- Single source of the user properties (same file that generates the WE project.json) -->
+    <EmbeddedResource Include="$(SynapseRoot)src\wallpaper-engine\properties.json" LogicalName="web/settings/properties.json" />
+    <EmbeddedResource Include="$(SynapseRoot)THIRD_PARTY_LICENSES.md" LogicalName="web/settings/THIRD_PARTY_LICENSES.md" />
+    <!-- Desktop-only web files: host bridge and settings UI -->
+    <EmbeddedResource Include="Web\host-bridge.js" LogicalName="web/host-bridge.js" />
+    <EmbeddedResource Include="Web\settings\index.html" LogicalName="web/settings/index.html" />
+    <EmbeddedResource Include="Web\settings\settings.css" LogicalName="web/settings/settings.css" />
+    <EmbeddedResource Include="Web\settings\settings.js" LogicalName="web/settings/settings.js" />
+    <EmbeddedResource Include="..\..\assets\icon-256.png" LogicalName="web/settings/icon.png" />
+    <EmbeddedResource Include="..\..\assets\ui\hero.jpg" LogicalName="web/settings/hero.jpg" />
+    <EmbeddedResource Include="..\..\assets\ui\mode-*.jpg" LogicalName="web/settings/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\assets\synapse.ico" LogicalName="app/synapse.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Web\**" />
+  </ItemGroup>
+
+  <Target Name="SynapseCheckWebBuild" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(SynapseWebDist)assets\synapse.js')"
+           Text="SYNAPSE web build not found at $(SynapseWebDist). Run 'npm run build' in $(SynapseRoot) (exe/scripts/build.ps1 does it for you)." />
+  </Target>
+
+  <!-- The WebView2 package always references its WPF control; this WinForms app never uses it. -->
+  <Target Name="SynapseDropWebView2Wpf" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,760 @@
+{
+  "startedAt": "2026-12-08T23:21:31",
+  "machine": {
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "cores": 12
+  },
+  "exe": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\publish\\SynapseWallpaper.exe",
+  "startupSeconds": 0,
+  "settingsWarmupMs": 8679,
+  "secondsFromProcessStartToReady": 9.26,
+  "webview2": "158.0.4370.61",
+  "browserArguments": "--disable-features=CalculateNativeWinOcclusion --force_high_performance_gpu --disable-background-networking --no-first-run",
+  "settings": {
+    "Monitor": "all",
+    "FpsLimit": 60,
+    "RenderResolution": "4k",
+    "preset": "championship"
+  },
+  "runningPhase": [
+    {
+      "t": 3,
+      "fps": 59.9,
+      "workingSetMB": 603,
+      "privateMB": 2402,
+      "adaptive": 1
+    },
+    {
+      "t": 6,
+      "fps": 60,
+      "workingSetMB": 610,
+      "privateMB": 2420,
+      "adaptive": 1
+    },
+    {
+      "t": 9,
+      "fps": 60,
+      "workingSetMB": 609,
+      "privateMB": 2419,
+      "adaptive": 1
+    },
+    {
+      "t": 12,
+      "fps": 60,
+      "workingSetMB": 611,
+      "privateMB": 2509,
+      "adaptive": 1
+    },
+    {
+      "t": 15,
+      "fps": 60,
+      "workingSetMB": 611,
+      "privateMB": 2466,
+      "adaptive": 1
+    },
+    {
+      "t": 18,
+      "fps": 60,
+      "workingSetMB": 610,
+      "privateMB": 2568,
+      "adaptive": 1
+    },
+    {
+      "t": 20,
+      "fps": 59.9,
+      "workingSetMB": 611,
+      "privateMB": 2477,
+      "adaptive": 1
+    }
+  ],
+  "surfaces": [
+    {
+      "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+      "desktop": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "1 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "monitorBounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1920,
+          1080
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "3840x2160"
+      },
+      "stats": {
+        "fps": 59.99844453896838,
+        "frameMs": 16.66709875037694,
+        "p95": 16.80000000000291,
+        "cpuMs": 0.7581769089438315,
+        "output": [
+          3840,
+          2160
+        ],
+        "internal": [
+          3840,
+          2160
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 38,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 6,
+        "scheduled": 17,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:15 neural cascade @row 13"
+        ],
+        "now": 18.888933333333544
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "Vendor": "Google Inc. (NVIDIA)",
+      "png": "monitor1.png",
+      "pngSize": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "monitor": "Monitor 2 \u2014 1280\u00D71024",
+      "desktop": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "0 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 2 \u2014 1280\u00D71024",
+        "monitorBounds": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1280,
+          1024
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "3840x3072"
+      },
+      "stats": {
+        "fps": 59.97049436101658,
+        "frameMs": 16.67486670995401,
+        "p95": 16.80000000000291,
+        "cpuMs": 0.7785831404923403,
+        "output": [
+          3840,
+          3072
+        ],
+        "internal": [
+          3840,
+          3072
+        ],
+        "adaptiveScale": 1,
+        "drawCalls": 1,
+        "triangles": 1,
+        "glyphs": 10529,
+        "fibers": 240,
+        "photons": 33,
+        "photonCapacity": 1024,
+        "dropped": 0,
+        "waves": 4,
+        "scheduled": 22,
+        "quality": "championship",
+        "memory": {
+          "geometries": 12,
+          "textures": 26
+        },
+        "programs": 15,
+        "log": [
+          "0:14 neural cascade @row 24"
+        ],
+        "now": 19.421866666666848
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "Vendor": "Google Inc. (NVIDIA)",
+      "png": "monitor2.png",
+      "pngSize": [
+        1280,
+        1024
+      ]
+    }
+  ],
+  "resourcesRunning": {
+    "windowSeconds": 5,
+    "cpuPercentOfMachine": 7.23,
+    "workingSetMB": 634,
+    "privateMB": 2639.8,
+    "processes": [
+      {
+        "pid": 17856,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0.26,
+        "workingSetMB": 152.3,
+        "privateMB": 67.5
+      },
+      {
+        "pid": 2176,
+        "kind": "Renderer",
+        "cpuPercent": 0.99,
+        "workingSetMB": 78.8,
+        "privateMB": 37
+      },
+      {
+        "pid": 5068,
+        "kind": "Gpu",
+        "cpuPercent": 5.02,
+        "workingSetMB": 133.9,
+        "privateMB": 2433.7
+      },
+      {
+        "pid": 14376,
+        "kind": "Renderer",
+        "cpuPercent": 0.96,
+        "workingSetMB": 81.5,
+        "privateMB": 39.8
+      },
+      {
+        "pid": 16528,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.5,
+        "privateMB": 12.6
+      },
+      {
+        "pid": 17684,
+        "kind": "Browser",
+        "cpuPercent": 0,
+        "workingSetMB": 126.3,
+        "privateMB": 40.8
+      },
+      {
+        "pid": 20036,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.6,
+        "privateMB": 8.4
+      }
+    ]
+  },
+  "resourcesPaused": {
+    "windowSeconds": 4,
+    "cpuPercentOfMachine": 0.29,
+    "workingSetMB": 635.8,
+    "privateMB": 2285.4,
+    "processes": [
+      {
+        "pid": 17856,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0.1,
+        "workingSetMB": 154.6,
+        "privateMB": 69.6
+      },
+      {
+        "pid": 2176,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 78.8,
+        "privateMB": 37
+      },
+      {
+        "pid": 5068,
+        "kind": "Gpu",
+        "cpuPercent": 0,
+        "workingSetMB": 133.3,
+        "privateMB": 2077.2
+      },
+      {
+        "pid": 14376,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 81.6,
+        "privateMB": 39.8
+      },
+      {
+        "pid": 16528,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.5,
+        "privateMB": 12.6
+      },
+      {
+        "pid": 17684,
+        "kind": "Browser",
+        "cpuPercent": 0.2,
+        "workingSetMB": 126.3,
+        "privateMB": 40.7
+      },
+      {
+        "pid": 20036,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.6,
+        "privateMB": 8.4
+      }
+    ]
+  },
+  "resourcesDeepPause": {
+    "windowSeconds": 4,
+    "cpuPercentOfMachine": 0,
+    "workingSetMB": 489.9,
+    "privateMB": 2029.5,
+    "processes": [
+      {
+        "pid": 17856,
+        "kind": "host (SynapseWallpaper.exe)",
+        "cpuPercent": 0,
+        "workingSetMB": 150.1,
+        "privateMB": 64.8
+      },
+      {
+        "pid": 2176,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 18.4,
+        "privateMB": 29.2
+      },
+      {
+        "pid": 5068,
+        "kind": "Gpu",
+        "cpuPercent": 0,
+        "workingSetMB": 113.3,
+        "privateMB": 1843.1
+      },
+      {
+        "pid": 14376,
+        "kind": "Renderer",
+        "cpuPercent": 0,
+        "workingSetMB": 20.2,
+        "privateMB": 30.7
+      },
+      {
+        "pid": 16528,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 40.7,
+        "privateMB": 12.6
+      },
+      {
+        "pid": 17684,
+        "kind": "Browser",
+        "cpuPercent": 0,
+        "workingSetMB": 126.7,
+        "privateMB": 40.7
+      },
+      {
+        "pid": 20036,
+        "kind": "Utility",
+        "cpuPercent": 0,
+        "workingSetMB": 20.6,
+        "privateMB": 8.4
+      }
+    ]
+  },
+  "activityMonitor": {
+    "desktopFocused": false,
+    "foreground": "SDL_app [pxgme]",
+    "power": "PowerInfo { OnBattery = False, EnergySaver = False, BatteryPercent = 100, SavingPower = False }",
+    "cover": [
+      {
+        "Label": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "cover": "Maximized"
+      },
+      {
+        "Label": "Monitor 2 \u2014 1280\u00D71024",
+        "cover": "Maximized"
+      }
+    ]
+  },
+  "autostartRestoredTo": null,
+  "checks": [
+    {
+      "check": "wallpaper surfaces started and pages ready",
+      "pass": true,
+      "detail": "2 surface(s) in 0,0 s"
+    },
+    {
+      "check": "monitor 1: window parented behind SHELLDLL_DefView (desktop icons)",
+      "pass": true,
+      "detail": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "1 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 1 (principal) \u2014 1920\u00D71080",
+        "monitorBounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1920,
+          1080
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "3840x2160"
+      }
+    },
+    {
+      "check": "monitor 2: window parented behind SHELLDLL_DefView (desktop icons)",
+      "pass": true,
+      "detail": {
+        "mode": "ProgmanWorkerW",
+        "ancestry": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WorkerW[explorer]",
+          "Progman[explorer]"
+        ],
+        "parentIsTarget": true,
+        "windowVisible": true,
+        "parentVisible": true,
+        "progmanChildrenTopToBottom": "SHELLDLL_DefView \u003E WorkerW",
+        "containerBelowDesktopIcons": true,
+        "indexAmongSiblings": "0 of 4 (0 = topmost)",
+        "siblingProcesses": [
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WindowsForms10.Window.0.app.0.be6c52_r3_ad1[SynapseWallpaper]",
+          "WPEDesktopCEFWindow[wallpaper64]",
+          "WPEVideoWallpaper[wallpaper64]"
+        ],
+        "screenRect": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "cloaked": false,
+        "monitor": "Monitor 2 \u2014 1280\u00D71024",
+        "monitorBounds": [
+          -1280,
+          0,
+          1280,
+          1024
+        ],
+        "dpiScale": 1,
+        "controllerBounds": [
+          1280,
+          1024
+        ],
+        "rasterizationScale": 1,
+        "forcedRenderSize": "3840x3072"
+      }
+    },
+    {
+      "check": "stability over 20 s: frame rate holds and memory does not grow",
+      "pass": true,
+      "detail": {
+        "fpsMin": 59.9,
+        "fpsMax": 60,
+        "privateMBEarly": 2402,
+        "privateMBLate": 2477,
+        "samples": 7
+      }
+    },
+    {
+      "check": "monitor 1: WebGL 2 on the hardware GPU",
+      "pass": true,
+      "detail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "check": "monitor 1: render output = 3840\u00D72160",
+      "pass": true,
+      "detail": {
+        "output": [
+          3840,
+          2160
+        ],
+        "internal": [
+          3840,
+          2160
+        ],
+        "quality": "championship"
+      }
+    },
+    {
+      "check": "monitor 1: World Championship keeps the native internal resolution",
+      "pass": true,
+      "detail": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "check": "monitor 1: animating (fps \u003E 0, photons in flight, glyphs, fibres)",
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "photons": 38,
+        "glyphs": 10529,
+        "fibers": 240
+      }
+    },
+    {
+      "check": "monitor 1: frame rate follows the limit (60 fps)",
+      "pass": true,
+      "detail": 60
+    },
+    {
+      "check": "monitor 1: capture of the WebView2 output",
+      "pass": true,
+      "detail": {
+        "png": "monitor1.png",
+        "size": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "check": "monitor 1: no console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "monitor 2: WebGL 2 on the hardware GPU",
+      "pass": true,
+      "detail": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2070 SUPER (0x00001E84) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "check": "monitor 2: render output = 3840\u00D73072",
+      "pass": true,
+      "detail": {
+        "output": [
+          3840,
+          3072
+        ],
+        "internal": [
+          3840,
+          3072
+        ],
+        "quality": "championship"
+      }
+    },
+    {
+      "check": "monitor 2: World Championship keeps the native internal resolution",
+      "pass": true,
+      "detail": [
+        3840,
+        3072
+      ]
+    },
+    {
+      "check": "monitor 2: animating (fps \u003E 0, photons in flight, glyphs, fibres)",
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "photons": 33,
+        "glyphs": 10529,
+        "fibers": 240
+      }
+    },
+    {
+      "check": "monitor 2: frame rate follows the limit (60 fps)",
+      "pass": true,
+      "detail": 60
+    },
+    {
+      "check": "monitor 2: capture of the WebView2 output",
+      "pass": true,
+      "detail": {
+        "png": "monitor2.png",
+        "size": [
+          1280,
+          1024
+        ]
+      }
+    },
+    {
+      "check": "monitor 2: no console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "pause freezes the simulation",
+      "pass": true,
+      "detail": {
+        "p1": 24.777966666666543,
+        "p2": 24.777966666666543
+      }
+    },
+    {
+      "check": "resume continues without a time jump",
+      "pass": true,
+      "detail": {
+        "p2": 24.777966666666543,
+        "p3": 26.833599999999763
+      }
+    },
+    {
+      "check": "deep pause hides the pages",
+      "pass": true,
+      "detail": [
+        "teste de pausa profunda",
+        "teste de pausa profunda"
+      ]
+    },
+    {
+      "check": "wallpaper resumes after deep pause",
+      "pass": true,
+      "detail": {
+        "d1": 29.912099999999608,
+        "d2": 31.428799999999526
+      }
+    },
+    {
+      "check": "energy saver \u002B World Championship: native internal resolution kept, only fps capped (30)",
+      "pass": true,
+      "detail": {
+        "quality": "championship",
+        "output": [
+          3840,
+          2160
+        ],
+        "internal": [
+          3840,
+          2160
+        ],
+        "fps": 30,
+        "reason": "economia de energia do Windows"
+      }
+    },
+    {
+      "check": "offline: no request left the app",
+      "pass": true,
+      "detail": {
+        "blocked": 0,
+        "last": null
+      }
+    },
+    {
+      "check": "settings are written to disk",
+      "pass": true,
+      "detail": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\test-results\\selftest-4k-championship\\data\\settings\\settings.json"
+    },
+    {
+      "check": "recovery: wallpaper rebuilt automatically after its window was destroyed",
+      "pass": true,
+      "detail": {
+        "destroyed": true,
+        "rebuilt": true,
+        "attachedBehindIcons": true,
+        "seconds": 2,
+        "BrokenReason": "host window destroyed (Explorer restarted?)"
+      }
+    },
+    {
+      "check": "start paused: first frame drawn, then frozen",
+      "pass": true,
+      "detail": {
+        "now1": 0.016867999999999994,
+        "now2": 0.016867999999999994,
+        "brightPixelFraction": 0.0937,
+        "png": "start-paused.png"
+      }
+    },
+    {
+      "check": "start paused: resumes when unpaused",
+      "pass": true,
+      "detail": {
+        "before": 0.016867999999999994,
+        "after": 2.0834679999999968
+      }
+    },
+    {
+      "check": "autostart: HKCU Run value written",
+      "pass": true,
+      "detail": "\u0022D:\\aaDev\\WALLPAPERS\\bi\\exe\\publish\\SynapseWallpaper.exe\u0022 --autostart"
+    },
+    {
+      "check": "autostart: HKCU Run value removed",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "passed": 30,
+  "failed": 0,
+  "durationSeconds": 68,
+  "log": "D:\\aaDev\\WALLPAPERS\\bi\\exe\\test-results\\selftest-4k-championship\\data\\local\\logs\\synapse-20261208.log"
+}

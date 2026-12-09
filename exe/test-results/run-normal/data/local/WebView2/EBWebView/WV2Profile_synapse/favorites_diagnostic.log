@@ -1,0 +1,32 @@
+2026-12-09 02:11:36.120: [INFO] CurrentProfilePath: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse
+2026-12-09 02:11:36.120: [INFO] Profiles total count: 2
+2026-12-09 02:11:36.120: [INFO] Profile: name=Perfil 1 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\Default lastActive=null
+2026-12-09 02:11:36.120: [INFO] Profile: name=Perfil 2 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse lastActive=null
+2026-12-09 02:11:36.120: [INFO] LastUsedProfileDir: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\Default
+2026-12-09 02:11:36.120: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 02:11:36.120: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 02:11:36.120: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 02:11:36.120: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 02:12:51.104: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 02:13:21.945: [INFO] CurrentProfilePath: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse
+2026-12-09 02:13:21.945: [INFO] Profiles total count: 2
+2026-12-09 02:13:21.945: [INFO] Profile: name=Perfil 2 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse lastActive=2026-12-09T02:12:07.672Z
+2026-12-09 02:13:21.945: [INFO] Profile: name=Perfil 1 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\Default lastActive=null
+2026-12-09 02:13:21.945: [INFO] LastUsedProfileDir: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse
+2026-12-09 02:13:21.945: [INFO] MostRecentlyActiveProfile: name=Perfil 2 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse lastActive=2026-12-09T02:12:07.672Z
+2026-12-09 02:13:21.945: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 02:13:21.945: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 02:13:21.945: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 02:13:21.945: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 02:15:35.008: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 02:15:55.448: [INFO] CurrentProfilePath: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse
+2026-12-09 02:15:55.448: [INFO] Profiles total count: 2
+2026-12-09 02:15:55.448: [INFO] Profile: name=Perfil 2 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse lastActive=2026-12-09T02:12:07.672Z
+2026-12-09 02:15:55.448: [INFO] Profile: name=Perfil 1 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\Default lastActive=null
+2026-12-09 02:15:55.448: [INFO] LastUsedProfileDir: D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse
+2026-12-09 02:15:55.448: [INFO] MostRecentlyActiveProfile: name=Perfil 2 path=D:\aaDev\WALLPAPERS\bi\exe\test-results\run-normal\data\local\WebView2\EBWebView\WV2Profile_synapse lastActive=2026-12-09T02:12:07.672Z
+2026-12-09 02:15:55.448: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 02:15:55.448: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 02:15:55.448: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 02:15:55.448: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 02:18:17.111: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
